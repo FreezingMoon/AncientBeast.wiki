@@ -2,6 +2,7 @@ This document explains how the online multiplayer system
 should work; Warning: first draft, very rough state atm.
 
 nodejs server(s) dealing with lobbies and matchmaking
+basically a server that will deal with other servers
 
 master server handling accounts and logging in
 which are actually both optional gameplay parts
