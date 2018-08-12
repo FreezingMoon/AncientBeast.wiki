@@ -10,9 +10,7 @@ If you need to see other examples, check the in-game versions of the existing on
 TODO: provide overlay and/or blend template file
 
 ## Assets
-You're always free to use 3rd party assets within your work, just make sure have the proper [license](#licensing) and keep a list of where you found them.
-
-Here are some good places to find such assets:
+You're always free to use 3rd party assets within your work, just make sure have the proper [license](#licensing) and keep a list of where you found them. Here are some good places to find such assets:
 * [BlendSwap](https://www.blendswap.com)
 * [OpenGameArt](https://opengameart.org)
 
