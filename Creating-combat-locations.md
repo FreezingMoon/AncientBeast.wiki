@@ -3,7 +3,7 @@ The locations are usually themed with one of the deadly sins and tend find thems
 They're purely aesthetic, not influencing gameplay mechanics in any way.
 
 ## Specs
-The combat locations are 1920x1080 pixels static backgrounds provided in png format, final version being minimized usually using [tinypng](https://tinypng.com). The structure of the backgrounds is as follows: the top 1/3 of the image is the real background, showcasing some interesting scenery, but eye-catching details should not be positioned in the margins in order not to get overlapped by various UI elements, while the bottom 2/3 is basically a floor where the hexagonal grid and units are, so it should be walkable and designed in a way to not confuse players or distract too much from gameplay.
+The combat locations are 1920x1080 pixels static backgrounds provided in png format, final version being minimized usually using [tinypng](https://tinypng.com). The structure of the backgrounds is as follows: the top 1/3 of the image is the real background, showcasing some interesting scenery, but eye-catching details should not be positioned in the margins in order not to get overlapped by various UI elements, while the bottom 2/3 is basically a floor where the hexagonal grid and units are, so it should be walkable and designed in a way to not confuse players or distract too much from the actual gameplay.
 
 If you need to see other examples, check the in-game versions of the existing ones on our [GitHub repository](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/locations) or even dive into our [Mega art repo](https://mega.co.nz/#F!GAJAjAzL!AhBUayQndZbH_j2IL2B-nA), in `locations` folder.
 
