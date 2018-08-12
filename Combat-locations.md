@@ -23,6 +23,7 @@ This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0
 You're always free to use 3rd party assets within your work, just make sure have the proper [license](#licensing) and keep a list of where you found them. Here are some good places to find such assets:
 * [BlendSwap](https://www.blendswap.com)
 * [OpenGameArt](https://opengameart.org)
+
 It's very important that the assets used are the same [license](#licensing) or even a compatible and less restrictive one.
 
 ## Contribute
