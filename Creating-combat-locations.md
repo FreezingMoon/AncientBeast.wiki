@@ -8,14 +8,14 @@ The combat locations are 1920x1080 static backgrounds provided in png format, fi
 TODO: provide overlay and/or blend template file
 
 ## Assets
-You're always free to use 3rd party assets within your work, just make sure have the proper license and keep a list of where you found them.
+You're always free to use 3rd party assets within your work, just make sure have the proper [license](#licensing) and keep a list of where you found them.
 
 Here are some good places to find such assets:
 * [BlendSwap](https://www.blendswap.com)
 * [OpenGameArt](https://opengameart.org)
 
 ## Licensing
-This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned, the project, [Ancient Beast](https://AncientBeast.com) is mentioned/link, as well as the other artists in case you used work from.
+This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned, the project, [Ancient Beast](https://AncientBeast.com), is mentioned and ideally linked, as well as the other artists in case you used work from.
 
 ## Contribute
 You can see a list of proposed/upcoming combat locations on our GitHub page
