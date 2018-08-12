@@ -1,0 +1,32 @@
+## Details
+The locations are usually themed with one of the deadly sins and tend find themselves situated in one of the game realms described here https://ancientbeast.com/units/?view=dwellings in order to detail and reinforce them.
+They're purely aesthetic, not influencing gameplay mechanics in any way.
+
+## Specs
+The combat locations are 1920x1080 static backgrounds provided in png format, final version being minimized usually using [tinypng](https://tinypng.com). The structure of the backgrounds is as follows: the top 1/3 of the image is the real background, showcasing some interesting scenery, but eye-catching details should not be positioned in the margins in order not to get overlapped by various UI elements, while the bottom 2/3 is basically a floor where the hexagonal grid and units are, so it should be walkable and designed in a way to not confuse players.
+
+TODO: provide overlay and/or blend template file
+
+## Assets
+You're always free to use 3rd party assets within your work, just make sure have the proper license and keep a list of where you found them.
+
+Here are some good places to find such assets:
+* https://www.blendswap.com
+* https://opengameart.org
+
+## Licensing
+This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned, the project, [Ancient Beast](https://AncientBeast.com) is mentioned/link, as well as the other artists in case you used work from.
+
+## Contribute
+You can see a list of proposed/upcoming combat locations on our GitHub page
+https://github.com/FreezingMoon/AncientBeast/projects/7
+Feel free to register an account if you don't have one in order to contribute feedback, references or pick one up to do it yourself. You can provide wips on the open issue of the respective combat location or join us on Discord, in our #artist-hangout channel, here's an invitation link to it https://discord.gg/enyrVER
+
+In-game versions of the existing combat locations can be found here https://github.com/FreezingMoon/AncientBeast/tree/master/assets/locations
+along with the source files https://mega.co.nz/#F!GAJAjAzL!AhBUayQndZbH_j2IL2B-nA along in `locations` folder.
+
+You can submit your work right in the [GitHub](https://github.com/FreezingMoon/AncientBeast/projects/7
+) issue, in the mentioned [Discord](https://discord.gg/enyrVER) channel or via [email](mailto:DreadKnight@FreezingMoon.org?Subject=New combat location!).
+
+## Crediting
+If your contribution makes it in-game, you'll eventually get credited on the [website](https://AncientBeast.com/contribute/#artwork) and even in the [game](https://play.AncientBeast.com) itself probably. Contributors have a chance to get commissioned. While the project is not designed to be revenue-share, long time helpers that contribute quality work which gets included can occasionally receive donations if there's enough funding available.
