@@ -24,7 +24,7 @@ You're always free to use 3rd party assets within your work, just make sure have
 * [BlendSwap](https://www.blendswap.com)
 * [OpenGameArt](https://opengameart.org)
 
-It's very important that the assets used are the same [license](#licensing) or even a compatible and less restrictive one.
+It's important that the assets used are the same [license](#licensing) or a compatible and less restrictive one.
 
 ## Contribute
 You can see a list of proposed/upcoming combat locations on our [GitHub project page](https://github.com/FreezingMoon/AncientBeast/projects/7), nicely sorted based on realm.
