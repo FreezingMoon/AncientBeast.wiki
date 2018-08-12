@@ -19,7 +19,7 @@ This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0
 
 ## Contribute
 You can see a list of proposed/upcoming combat locations on our [GitHub project page](https://github.com/FreezingMoon/AncientBeast/projects/7), nicely sorted based on realm.
-Feel free to register an account if you don't have one in order to contribute feedback, reference images or pick up a task to do it yourself. You can even come up with new ones!
+Feel free to register an account if needed in order to contribute feedback, reference images or pick up a task to do it yourself. You can even come up with new ones!
 
 You can submit sketches, wips, final works in several ways, just do it:
 * [dA group folder](https://www.deviantart.com/ancient-beast/gallery/24087810/Combat-Locations)
