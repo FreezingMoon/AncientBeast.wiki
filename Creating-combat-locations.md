@@ -11,8 +11,8 @@ TODO: provide overlay and/or blend template file
 You're always free to use 3rd party assets within your work, just make sure have the proper license and keep a list of where you found them.
 
 Here are some good places to find such assets:
-* https://www.blendswap.com
-* https://opengameart.org
+* [BlendSwap](https://www.blendswap.com)
+* [OpenGameArt](https://opengameart.org)
 
 ## Licensing
 This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned, the project, [Ancient Beast](https://AncientBeast.com) is mentioned/link, as well as the other artists in case you used work from.
@@ -25,8 +25,12 @@ Feel free to register an account if you don't have one in order to contribute fe
 In-game versions of the existing combat locations can be found here https://github.com/FreezingMoon/AncientBeast/tree/master/assets/locations
 along with the source files https://mega.co.nz/#F!GAJAjAzL!AhBUayQndZbH_j2IL2B-nA along in `locations` folder.
 
-You can submit your work right in the [GitHub](https://github.com/FreezingMoon/AncientBeast/projects/7
-) issue, in the mentioned [Discord](https://discord.gg/enyrVER) channel or via [email](mailto:DreadKnight@FreezingMoon.org?Subject=New combat location!).
+You can submit sketches, wips, final works in several ways:
+* [dA group folder](https://www.deviantart.com/ancient-beast/gallery/24087810/Combat-Locations)
+* [respective GitHub issue](https://github.com/FreezingMoon/AncientBeast/projects/7
+)
+* [#artist-hangour Discord channel](https://discord.gg/enyrVER)
+* [email it to me](mailto:DreadKnight@FreezingMoon.org?Subject=New%20combat%20location!)
 
 ## Crediting
 If your contribution makes it in-game, you'll eventually get credited on the [website](https://AncientBeast.com/contribute/#artwork) and even in the [game](https://play.AncientBeast.com) itself probably. Contributors have a chance to get commissioned. While the project is not designed to be revenue-share, long time helpers that contribute quality work which gets included can occasionally receive donations if there's enough funding available.
