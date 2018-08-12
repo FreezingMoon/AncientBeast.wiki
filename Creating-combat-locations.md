@@ -30,4 +30,4 @@ You can submit sketches, wips, final works in several ways, just do it:
 Send over images, credits, blend files, either packed within or just make a zip file with everything.
 
 ## Crediting
-If your contribution makes it in-game, you'll eventually get credited on the [website](https://AncientBeast.com/contribute/#artwork) and even in the [game](https://play.AncientBeast.com) itself probably. Contributors have a chance to get commissioned. While the project is not designed to be revenue-share, long time helpers that contribute quality work which gets included can occasionally receive donations when there's enough funding available.
+If your contribution makes it in-game, you'll eventually get credited on the [website](https://AncientBeast.com/contribute/#artwork) and even in the [game](https://play.AncientBeast.com) itself probably. Contributors have a chance to get commissioned. While the project is not designed to be revenue-share, long time helpers that contribute quality work which gets included can occasionally receive donations when there's enough funding available, looking at you, [Patrons](https://www.patreon.com/FreezingMoon)!
