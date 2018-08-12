@@ -16,13 +16,14 @@ If you're working on a new location and want to see how it works with the curren
 
 TODO: provide overlay and/or blend template file
 
+## Licensing
+This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned along with the project, [Ancient Beast](https://AncientBeast.com), as well as the other artists in case you used work from.
+
 ## Assets
 You're always free to use 3rd party assets within your work, just make sure have the proper [license](#licensing) and keep a list of where you found them. Here are some good places to find such assets:
 * [BlendSwap](https://www.blendswap.com)
 * [OpenGameArt](https://opengameart.org)
-
-## Licensing
-This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned along with the project, [Ancient Beast](https://AncientBeast.com), as well as the other artists in case you used work from.
+It's very important that the assets used are the same [license](#licensing) or even a compatible and less restrictive one.
 
 ## Contribute
 You can see a list of proposed/upcoming combat locations on our [GitHub project page](https://github.com/FreezingMoon/AncientBeast/projects/7), nicely sorted based on realm.
