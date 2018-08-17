@@ -10,7 +10,7 @@ You can see some screenies of various combat locations in action on our [screens
 ## Tools
 We're using [Blender](https://blender.org), a free open source cross platform 3d modeling tool (and so much more) in order to create and render the backgrounds used in the game's combat. In case the scenes are fully 2d, then they can be done or assembled using image editors, such as [Gimp](https://gimp.org) or [Krita](https://krita.org).
 
-If you need to see other examples, check the in-game versions of the existing ones on our [GitHub repository](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/locations) or even dive into our [Mega art repo](https://mega.co.nz/#F!GAJAjAzL!AhBUayQndZbH_j2IL2B-nA), in `locations` folder.
+If you need to see other examples, check the in-game versions of the existing ones on our [GitHub repository](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/locations) or even dive into our [Mega art repo](https://mega.nz/#F!iUgjWY5B!PU8apR7b-efol0LI8VyssA), in `locations` folder.
 
 If you're working on a new location and want to see how it works with the current playable creatures, you can test out by importing their [cardboards](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/units/cardboards) and placing them over.
 
