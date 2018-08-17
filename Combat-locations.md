@@ -12,7 +12,7 @@ We're using [Blender](https://blender.org), a free open source cross platform 3d
 
 If you need to see other examples, check the in-game versions of the existing ones on our [GitHub repository](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/locations) or even dive into our [Mega art repo](https://mega.nz/#F!iUgjWY5B!PU8apR7b-efol0LI8VyssA), in `locations` folder, there's even a [template.blend](https://mega.nz/#!7conxCBD!yzUbevTLzkLzrtlYvvbWFtDyIEo8_tJljzJrK6SD8p0) file.
 
-If you're working on a new location and want to see how it works with the current playable creatures, you can test out by importing their [cardboards](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/units/cardboards) and placing them over.
+If you're working on a new location and want to see how it works with the current playable creatures, you can test out by importing their [cardboards](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/units/cardboards) and placing them over using one of the tools.
 
 ## Licensing
 This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned along with the project, [Ancient Beast](https://AncientBeast.com), as well as the other artists in case you used work from.
