@@ -10,11 +10,9 @@ You can see some screenies of various combat locations in action on our [screens
 ## Tools
 We're using [Blender](https://blender.org), a free open source cross platform 3d modeling tool (and so much more) in order to create and render the backgrounds used in the game's combat. In case the scenes are fully 2d, then they can be done or assembled using image editors, such as [Gimp](https://gimp.org) or [Krita](https://krita.org).
 
-If you need to see other examples, check the in-game versions of the existing ones on our [GitHub repository](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/locations) or even dive into our [Mega art repo](https://mega.nz/#F!iUgjWY5B!PU8apR7b-efol0LI8VyssA), in `locations` folder.
+If you need to see other examples, check the in-game versions of the existing ones on our [GitHub repository](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/locations) or even dive into our [Mega art repo](https://mega.nz/#F!iUgjWY5B!PU8apR7b-efol0LI8VyssA), in `locations` folder, there's even a [template.blend](https://mega.nz/#!7conxCBD!yzUbevTLzkLzrtlYvvbWFtDyIEo8_tJljzJrK6SD8p0) file.
 
 If you're working on a new location and want to see how it works with the current playable creatures, you can test out by importing their [cardboards](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/units/cardboards) and placing them over.
-
-TODO: provide overlay and/or blend template file
 
 ## Licensing
 This stuff is under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned along with the project, [Ancient Beast](https://AncientBeast.com), as well as the other artists in case you used work from.
