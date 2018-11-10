@@ -42,6 +42,11 @@ doesn't match, an official peer will join in to resolve
 the dispute in the background, making sure the match will
 resume properly and that the faulty peers are sanctioned
 
-References; good read concerning p2p technology
+Implementation references
+https://ssbc.github.io/secure-scuttlebutt
+https://github.com/Happy0/ssb-chess
+https://www.scuttlebutt.nz/applications
+
+Good read concerning p2p technology
 https://en.wikipedia.org/wiki/Torrent_poisoning
 http://arxiv.org/pdf/1504.01358.pdf
