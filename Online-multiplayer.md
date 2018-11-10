@@ -46,6 +46,7 @@ Implementation references
 https://ssbc.github.io/secure-scuttlebutt
 https://github.com/Happy0/ssb-chess
 https://www.scuttlebutt.nz/applications
+https://en.wikipedia.org/wiki/Gossip_protocol
 
 Good read concerning p2p technology
 https://en.wikipedia.org/wiki/Torrent_poisoning
