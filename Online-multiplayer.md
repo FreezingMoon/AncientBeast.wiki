@@ -45,6 +45,7 @@ resume properly and that the faulty peers are sanctioned
 Implementation references
 https://ssbc.github.io/secure-scuttlebutt
 https://github.com/Happy0/ssb-chess
+https://github.com/Happy0/ssb-chess-db
 https://www.scuttlebutt.nz/applications
 https://en.wikipedia.org/wiki/Gossip_protocol
 https://en.wikipedia.org/wiki/Distributed_hash_table
