@@ -48,12 +48,12 @@ Implementation references
 * https://github.com/Happy0/ssb-chess-db
 * https://github.com/ssbc/ssb-viewer
 * https://www.scuttlebutt.nz/applications
-* https://github.com/noffle/p2p-faq
 * https://en.wikipedia.org/wiki/Gossip_protocol
 * https://en.wikipedia.org/wiki/Distributed_hash_table
-* https://en.wikipedia.org/wiki/HMAC
 * https://link.medium.com/na3NCJt8IR
+* https://en.wikipedia.org/wiki/HMAC
 
 Good read concerning p2p technology
+* https://github.com/noffle/p2p-faq
 * https://en.wikipedia.org/wiki/Torrent_poisoning
 * http://arxiv.org/pdf/1504.01358.pdf
