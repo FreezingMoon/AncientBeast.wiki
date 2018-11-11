@@ -48,6 +48,7 @@ https://github.com/Happy0/ssb-chess
 https://github.com/Happy0/ssb-chess-db
 https://github.com/ssbc/ssb-viewer
 https://www.scuttlebutt.nz/applications
+https://github.com/noffle/p2p-faq
 https://en.wikipedia.org/wiki/Gossip_protocol
 https://en.wikipedia.org/wiki/Distributed_hash_table
 https://link.medium.com/na3NCJt8IR
