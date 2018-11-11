@@ -43,16 +43,16 @@ the dispute in the background, making sure the match will
 resume properly and that the faulty peers are sanctioned
 
 Implementation references
-https://ssbc.github.io/secure-scuttlebutt
-https://github.com/Happy0/ssb-chess
-https://github.com/Happy0/ssb-chess-db
-https://github.com/ssbc/ssb-viewer
-https://www.scuttlebutt.nz/applications
-https://github.com/noffle/p2p-faq
-https://en.wikipedia.org/wiki/Gossip_protocol
-https://en.wikipedia.org/wiki/Distributed_hash_table
-https://link.medium.com/na3NCJt8IR
+* https://ssbc.github.io/secure-scuttlebutt
+* https://github.com/Happy0/ssb-chess
+* https://github.com/Happy0/ssb-chess-db
+* https://github.com/ssbc/ssb-viewer
+* https://www.scuttlebutt.nz/applications
+* https://github.com/noffle/p2p-faq
+* https://en.wikipedia.org/wiki/Gossip_protocol
+* https://en.wikipedia.org/wiki/Distributed_hash_table
+* https://link.medium.com/na3NCJt8IR
 
 Good read concerning p2p technology
-https://en.wikipedia.org/wiki/Torrent_poisoning
-http://arxiv.org/pdf/1504.01358.pdf
+* https://en.wikipedia.org/wiki/Torrent_poisoning
+* http://arxiv.org/pdf/1504.01358.pdf
