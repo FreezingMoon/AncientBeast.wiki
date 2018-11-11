@@ -51,6 +51,7 @@ Implementation references
 * https://github.com/noffle/p2p-faq
 * https://en.wikipedia.org/wiki/Gossip_protocol
 * https://en.wikipedia.org/wiki/Distributed_hash_table
+* https://en.wikipedia.org/wiki/HMAC
 * https://link.medium.com/na3NCJt8IR
 
 Good read concerning p2p technology
