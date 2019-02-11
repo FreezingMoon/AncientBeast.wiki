@@ -57,3 +57,6 @@ Good read concerning p2p technology
 * https://github.com/noffle/p2p-faq
 * https://en.wikipedia.org/wiki/Torrent_poisoning
 * http://arxiv.org/pdf/1504.01358.pdf
+
+A list of p2p stuff
+https://github.com/ziasistani/awesome-peer-to-peer
