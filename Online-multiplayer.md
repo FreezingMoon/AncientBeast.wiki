@@ -19,7 +19,7 @@ there can be official peers that will spectate certain games
 in order to validate the moves done by the players real time
 this will happen for official tournament rounds, games where
 bitcoin bets are taking place between all the players and
-any matches in which a player with an active subscrition is
+any matches in which a player with an active subscription is
 newly registered accounts (assumed new players) could also
 be babysit in order to make sure they're not being trolled
 or that they're not cheating themselves, causing frustration
@@ -48,6 +48,7 @@ Implementation references
 * https://github.com/Happy0/ssb-chess-db
 * https://github.com/ssbc/ssb-viewer
 * https://www.scuttlebutt.nz/applications
+* https://github.com/dragonflyoss/dragonfly
 * https://en.wikipedia.org/wiki/Gossip_protocol
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * https://link.medium.com/na3NCJt8IR
