@@ -1,3 +1,7 @@
+The purpose of this document is to serve as an overall design guideline for developing new units.
+It's not meant to educate on the basic info, which is provided on the [website documentation](https://ancientbeast.com/documentation/?id=info).  
+//TODO: clean up this wiki page from the basic info, which should be merged into documentation if essential
+
 Sets
 ====
 This game project strives for 3 sets of units, each having creatures from 7 realms that range from 7 level types, plus a few other creatures that summoners (materializing the creatures) or summons (creatures by a materialized creature).
@@ -25,4 +29,4 @@ Abilities
 =========
 Units have 4 abilities along with upgrades, the first ability is a passive one, automatically upgrading itself after staying alive a number of rounds, next one is usually a melee range rather basic attack but still having some kind of gimmy-trick to it in order to set it apart somehow and keep things interesting, then a more powerful ability that costs more energy and last, an ultimate one that tends to be very expensive but can have a huge impact on the combat's outcome.
 Active abilities become better after a specific number of uses; it's ideal for all upgrades to not be designed as dual-edged swords as much as possible, since they can't be avoided. Good ability design is when a player can easily figure out what that creature can do just by looking at it, everything serves a purpose! Take great importance of the main details.
-The ability icons are svg format, usually found on https://game-icons.net - using transparent background and 4px black outline.
+The ability icons are svg format, usually found on [Game Icons](https://game-icons.net), style being transparent background and 4px black outline for all the shapes.
