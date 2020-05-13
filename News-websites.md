@@ -2,6 +2,6 @@ Ideally these websites should be poked at whenever there's a big new release, pr
 
 Name | Website | Notes | Email
 ---|---|---|---
-Alpha Beta Gamer | https://alphabetagamer.com | Reviews on indie games
+Alpha Beta Gamer | https://alphabetagamer.com | Reviews on indie games | Admin@AlphaBetaGamer.com
 Phaser | https://phaser.io | The engine we're using | support@phaser.io
-FGP | https://freegameplanet.com | Free video games | admin@freegameplanet.com
+FGP | https://freegameplanet.com | Free video games | admin@FreeGamePlanet.com
