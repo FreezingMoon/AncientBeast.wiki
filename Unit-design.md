@@ -8,6 +8,7 @@ Sets
 This game project strives for 3 sets of units, each having creatures from 7 realms that range from 7 level types, plus a few other creatures that summoners (materializing the creatures) or summons (creatures by a materialized creature).
 That means over 150 units, hence the need of this document, which will hopefully serve as an overall guideline.  
 //TODO: as a reference, mention how many playable characters some of the other reference games have, like HoMM3/Dota2/LoL
+//TODO: perhaps include sets here and deprecate the other page https://github.com/FreezingMoon/AncientBeast/wiki/Faction-realms
 
 Role
 ====
