@@ -1,7 +1,7 @@
 Ideally these websites should be poked at whenever there's a big new release, provided they don't pick up that news themselves, as it happened before in some cases.
 
 Name | Website | Notes | Email
----|---|---
-Alpha Beta Gamer | https://alphabetagamer.com | Reviews on indie games | x
-Phaser | https://phaser.io | The engine we're using | x
+---|---|---|---
+Alpha Beta Gamer | https://alphabetagamer.com | Reviews on indie games
+Phaser | https://phaser.io | The engine we're using
 FGP | https://www.freegameplanet.com | Free video games | admin@freegameplanet.com
