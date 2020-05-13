@@ -1,4 +1,4 @@
-Here's a list of people that could eventually test out the project while recording or livestreaming the session:
+Here's a list of people that could eventually test out the project while recording or live streaming it:
 
 name | channel
 ---|---
