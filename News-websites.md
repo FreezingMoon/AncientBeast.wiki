@@ -4,4 +4,4 @@ Name | Website | Notes | Email
 ---|---|---|---
 Alpha Beta Gamer | https://alphabetagamer.com | Reviews on indie games
 Phaser | https://phaser.io | The engine we're using
-FGP | https://www.freegameplanet.com | Free video games | admin@freegameplanet.com
+FGP | https://freegameplanet.com | Free video games | admin@freegameplanet.com
