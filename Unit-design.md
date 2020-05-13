@@ -1,6 +1,7 @@
-The purpose of this document is to serve as an overall design guideline for developing new units.
-It's not meant to educate on the basic info, which is provided on the [website documentation](https://ancientbeast.com/documentation/?id=info).  
+The purpose of this document is to serve as an overall design guideline for developing new units.  
+It is not meant to educate on the basic info, which is provided on the [website documentation](https://ancientbeast.com/documentation/?id=info).  
 //TODO: clean up this wiki page from the basic info, which should be merged into documentation if essential
+//TODO: provide examples of good and bad practices for each category
 
 Sets
 ====
