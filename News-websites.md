@@ -1,3 +1,5 @@
+Ideally these websites should be poked at whenever there's a big new release, provided they don't pick up that news themselves, as it happened before in some cases.
+
 Name | Website | Notes
 ---|---|---
 Alpha Beta Gamer | https://alphabetagamer.com | Reviews on indie games
