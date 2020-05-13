@@ -10,7 +10,7 @@ DiabetusRP | https://youtube.com/user/DiabetusRP
 CrazyGamerMike | https://youtube.com/user/CrazyGamerMike
 TheMeInTeam | http://youtube.com/user/TheMelnTeam
 Resonance22 | https://youtube.com/user/Resonance22Channel
-KingHuman | https://youtube.com/channel/UC1CK0ojo3qBdpwqZ7h8pzmw
+KingHuman | https://www.youtube.com/user/KingHuman
 Willam211 | https://youtube.com/user/willam211
 Bogdan Sverediuk | https://youtube.com/user/etbasch
 Jupiter Hadley | https://youtube.com/user/JupCraftGaming
