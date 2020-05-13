@@ -1,4 +1,4 @@
 Name | Website | Notes
 ---|---|---
-Alpha Beta Gamer | http://alphabetagamer.com | Reviews on indie games
-Phaser | http://phaser.io | The game engine we're using
+Alpha Beta Gamer | https://alphabetagamer.com | Reviews on indie games
+Phaser | https://phaser.io | The engine we're using
