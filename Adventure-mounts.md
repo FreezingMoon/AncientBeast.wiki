@@ -60,7 +60,7 @@ Ice Demon - has spikes on the back.
 Cycloper - can pick up nearby resources and artifacts without walking.  
 Satyr - provides a bonus offensive stat when attacking.  
 
-Removed
+Removed  
 Cataract - regains some movement on combat victory.  
 
 Unsuitable  
