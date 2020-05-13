@@ -22,11 +22,11 @@ Mech - plasma reactor that allows recharging some points daily.
 Hovercraft - no terrain penalty, can even travel over water easily.  
 
 **Envy**  
-Cycloper - can pick up nearby resources and artifacts without walking.  
 Night Stalker - bad sight, but can estimate the surroundings pretty well.  
 
-
 Unsuitable  
+Nutcase - has tentacles on back.  
+
 Scorpius - tends to travel underground.  
 Razorback - has problematic back spikes.  
 
@@ -57,11 +57,13 @@ Impaler - has very fragile legs.
 Ice Demon - has spikes on the back.  
 
 **Wrath**  
-Flesh Cleanser - regains some movement on combat victory.  
+Cycloper - can pick up nearby resources and artifacts without walking.  
 Satyr - provides a bonus offensive stat when attacking.  
 
+Removed
+Cataract - regains some movement on combat victory.  
+
 Unsuitable  
-Nutcase - has tentacles on back.  
 Headless - blind, deaf and spiky.  
 Horn Head - gear, blind and deaf.  
 Sarcophag - has spikes on back.  
