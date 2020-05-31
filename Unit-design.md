@@ -32,3 +32,15 @@ Abilities
 Units have 4 abilities along with upgrades, the first ability is a passive one, automatically upgrading itself after staying alive a number of rounds, next one is usually a melee range rather basic attack but still having some kind of gimmy-trick to it in order to set it apart somehow and keep things interesting, then a more powerful ability that costs more energy and last, an ultimate one that tends to be very expensive but can have a huge impact on the combat's outcome.
 Active abilities become better after a specific number of uses; it's ideal for all upgrades to not be designed as dual-edged swords as much as possible, since they can't be avoided. Good ability design is when a player can easily figure out what that creature can do just by looking at it, everything serves a purpose! Take great importance of the main details.
 The ability icons are svg format, usually found on [Game Icons](https://game-icons.net), style being transparent background and 4px black outline for all the shapes.
+
+Design
+======
+Due to the fact that we're reusing mirrored left/right and diagonals mirrored sprite sheets, all the units should be fairly symmetrical overall in terms of negative shape, except held gear (which could in practice switch hands provided unit is ambidextrous).
+
+Creatures should have recognizable negative shape and should properly differentiate themselves from other existing ones. They shouldn't be bloated with too many attention drawing tiny details and it should be fairly obvious overall what they're capable of, as well as to which realm they belong to. A great video about how to design character design can be found here https://youtu.be/8wm9ti-gzLM
+
+Animation
+=========
+Each creature is 3d modeled using Blender. We're rendering each action into a sprite sheet, using our custom Blender add-on called Spritify https://github.com/jmattspartacus/blender_spritify
+
+https://www.youtube.com/watch?v=uDqjIdI4bF4
