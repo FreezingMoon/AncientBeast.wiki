@@ -36,7 +36,7 @@ Pride
 They're above everyone else. Literally at least.
 Hundreds of years ago, some of the population, mainly the rich from the other realms, tried separating themselves from the rest, so they built all sorts of floating fortresses.
 
-Some prefer to wear masks in order to avoid anything happening to their pretty faces.
+Creatures from this realm have abilities that let them easily go from one floating island to another and are usually colorful skin wise, which they tend to reveal quite a bit, but some prefer to wear masks in order to avoid anything happening to their pretty faces.
 Sets: masked/crafty/enhanced
 
 Sloth
