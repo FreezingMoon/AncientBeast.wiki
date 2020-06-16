@@ -92,7 +92,7 @@ Forsaken Portal - Abolished
 Stairway that lead into a rather unsettling portal
 
 
-Sloth
+### Sloth
 
 Carrot Cottage - Snow Bunny
 Dried Aquarium - Blue Shrimp
