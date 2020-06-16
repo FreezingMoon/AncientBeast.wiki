@@ -14,6 +14,7 @@ Release
 
 Brainstorm
 * [Expansion](Expansion)
+* [Dwellings](Dwellings)
 * [Story](Story)
 * [Mounts](Mounts)
 * [Decentralized](Decentralized)
