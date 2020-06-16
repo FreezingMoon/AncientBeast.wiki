@@ -1,17 +1,17 @@
 Development
-* [Unit development](Unit-development)
-* [Combat locations](Combat-locations)
-* [Faction realms](Faction-realms)
-* [Tools used](Tools-used)
+* [Units](Units)
+* [Locations](Locations)
+* [Factions](Factions)
+* [Tools](Tools)
 
 Gameplay
-* [Game tutorial](Game-tutorial)
-* [Online multiplayer](Online-multiplayer)
+* [Tutorial](Tutorial)
+* [Multiplayer](Multiplayer)
 
 Release
-* [News websites](News-websites)
-* [Video makers](Video-makers)
+* [NWebsites](Websites)
+* [Videos](Videos)
 
 Brainstorm
-* [Story brainstorm](Story-brainstorm)
-* [Adventure mounts](Adventure-mounts)
+* [Story](Story)
+* [Mounts](Mounts)
