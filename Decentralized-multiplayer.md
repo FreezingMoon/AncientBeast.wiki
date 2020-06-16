@@ -1,4 +1,4 @@
-Edit: We went for [Nakama](https://heroiclabs.com) for the first stage.
+Edit: We went for [Nakama](https://heroiclabs.com) for the first stage to get things going.
 
 This document explains how the decentralized online multiplayer system
 should work; Warning: first draft, very rough state atm.
