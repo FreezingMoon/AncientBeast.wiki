@@ -1,9 +1,9 @@
 ## Details
-The locations are usually themed with one of the deadly sins and tend find themselves situated in one of the game realms described here https://ancientbeast.com/units/?view=dwellings in order to detail and reinforce them.
+The combat locations are usually themed with one of the deadly sins and tend find themselves situated in one of the game realms described here https://ancientbeast.com/units/?view=dwellings in order to detail and reinforce them.
 They're purely aesthetic, not influencing gameplay mechanics in any way.
 
 ## Specs
-The combat locations are 1920x1080 pixels static backgrounds provided in png format, final version being minimized usually using [tinypng](https://tinypng.com). The structure of the backgrounds is as follows: the top 1/3 of the image is the real background, showcasing some interesting scenery, but eye-catching details should not be positioned in the margins in order not to get overlapped by various UI elements, while the bottom 2/3 is basically a floor where the hexagonal grid and units are, so it should be walkable and designed in a way to not confuse players or distract too much from the actual gameplay.
+Their size is 1920 by 1080 pixels, provided in png format, final version being minimized usually using [tinypng](https://tinypng.com). The structure of the backgrounds is as follows: the top 1/3 of the image is the real background, showcasing some interesting scenery, but eye-catching details should not be positioned in the margins in order not to get overlapped by various UI elements, while the bottom 2/3 is basically a floor where the hexagonal grid and units are, so it should be walkable and designed in a way to not confuse players or distract too much from the actual gameplay.
 
 You can see some screenies of various combat locations in action on our [screenshot gallery](https://ancientbeast.com/media/?type=screenshots#focus).
 
