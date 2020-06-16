@@ -44,6 +44,9 @@ doesn't match, an official peer will join in to resolve
 the dispute in the background, making sure the match will
 resume properly and that the faulty peers are sanctioned
 
+This would allow for a decentralized account system
+* https://3box.io/products/profiles
+
 Implementation references
 * https://ssbc.github.io/secure-scuttlebutt
 * https://github.com/Happy0/ssb-chess
