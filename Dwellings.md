@@ -39,6 +39,7 @@ Desert Oasis - Scorpius
 While everything is all sun and sand around, the oasis is sure to attract desperate creatures with it's small pond to fill their thirst, tasty looking vegetation to fill their hunger and palm tree making shadow to cool off even more after eating and drinking. Yet they might be not weary that it's all too good to be true.
 
 Sliced Canyon - Spikes
+
 Grotesque/Grave Cavern - Batmadillo
 
 ### Gluttony
@@ -64,17 +65,25 @@ A forest having a small glade, with a dead tree in the middle, having butterflie
 ### Lust
 
 Boiling Crater - Lava Mollusk
-Spiral Shell - Magma Spawn
-Crystal Carapace - Infernal
+
+Spiral Shell - Infernal
+
+Crystal Carapace - Crystalis
+
 Weapon Forge - Metal Face
+
 Active Volcano - Vulcan
+
 Crematory Passage - Volpyr
+
 Female Statue / Fire Fall - Succubus
+
 Egg Shrine - Fire Bird
 
 ### Pride
 
 Candy Booth - Gumble
+
 Bunker Club - Royal Guard
 One or more snow caves that cave the entrances blocked by huge snow boulders.
 
@@ -85,6 +94,7 @@ Braille Library - Bookworm
 A rectangular structure made all out of huge books, entrance being done in the middle of the lenght, after you climb some stairs. The roof is made out of 3 huge opened books facing upside-down. This structure contains some strange books, probably written in binary code, that only the troglodytes can read by swipping their tongues over the pages.
 
 Massive Cannon - Aegis
+
 Animal Temple - Chimera
 A strange garden featuring a variety of roughly sculpted animal shapes scattered all around, though this place always gives you the impression something is moving in the corner of your eyes.
 
@@ -118,9 +128,15 @@ A cool palace having a lot of ice spikes around and the main entrance being thro
 ### Wrath
 
 Ink Pot - Shadow Leech
+
 Bone Kennels - Cataract
+
 Guillotine Trap - Headless
+
 Leather Boot - Flayed
+
 Giant Skull - Horn Head
+
 Meat Grinder - Satyr
+
 Desecrated Tomb - Sarcophag
