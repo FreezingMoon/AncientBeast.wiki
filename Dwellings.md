@@ -1,12 +1,4 @@
-Main structure
-When you pick a realm, you'll have to claim it by building a main structure on it. This has huge hitpoints, up to 7 levels, increasing resource generation, unlocking structures and providing some abilities, one each level, either defensive or offensive (iron curtain, shroud, plasma shield, lightning strike/storm, meteor shower, blizzard storm, comet, fog, satellite scan, mirrage, drone strike, super repair, disintegration, change position, sell structure, sabbotage/disable structure, earthquake, nuke strike, catapult siege, swap location, infiltrate)
-
-1-7 dwellings special structures, could be gold mine (or some realm specific resource) and plasma generator city layout: 3x3 grid; square (homm3) or diamond (isometric, homm4) to be decided; battleships style, coordinate system 1-7 (realm), 1-3 (x), 1-3 (y), meaning 63 combinations
-//sloth special structure (reshaper/reconfigurator): split higher level unit into 2 smaller ones or the other way
-
-
-//resources: gold (common), plasma (mostly used for combat) and 7 types of crystals, specific to each realm
-Avarice
+### Avarice
 
 Piggy Bank - Swine Thug
 Them pigs really learned their lesson, no longer giving in to the big bad wolf. Their houses are now made out of state of the art adamantium safes, with roofs on top!
@@ -15,7 +7,7 @@ Pricy Tavern - Bounty Hunter
 Nobody sane dares to hang around in this place for the "friendly" people and drinks, some only dare to adventure here in acts of desperation as a last resort solution when in need of a hitman.
 
 Black Market - Cyber Hound
-Here's the place to find all sorts of gadgets, mass destruction weapons and even dangerous prosthetics if you lose a limb if your negotation skills were poor.
+Here's the place to find all sorts of gadgets, mass destruction weapons and even dangerous prosthetics if you lose a limb if your negotiation skills were poor.
 
 Cash Casino - Greedy Knight
 Enter this place in hopes to win something and you'll be likely leaving empty handed or worse, in small pieces, no matter what. The house always wins!
@@ -27,10 +19,10 @@ Automated Factory - Living Armor
 Drones constantly dump raw materials into this industrial structure and every once in a while, confused massive golem like creatures start to wonder out of it.
 
 Tribute Altar - Golden Wyrm
-Rumor has it that each time someone passes by this place, he must throw a coin at it, otherwise a great force will weild the huge axe and cut him in half in a flash.
+Rumor has it that each time someone passes by this place, he must throw a coin at it, otherwise a great force will wield the huge axe and cut him in half in a flash.
 
 
-Envy
+### Envy
 
 Chickin Farm - Cycloper
 This could be a laboratory, having a femur bone fence surrounding it.
@@ -49,7 +41,7 @@ While everything is all sun and sand around, the oasis is sure to attract desper
 Sliced Canyon - Spikes
 Grotesque/Grave Cavern - Batmadillo
 
-Gluttony
+### Gluttony
 
 Fungal Throne - Toxic Shroom
 This funny chair might seem like a cool place to sit and relax, but when you'll get up, you won't get very far. Ingenious a trap designed by the shrooms, which will consume your corpse.
@@ -69,7 +61,7 @@ Waterfall Den - Moss Hound
 A forest having a small glade, with a dead tree in the middle, having butterflies in it. The forest is so tick that the trees are forming a wall, the only visible entrance appears to be a wolf shaped den.
 
 
-Lust
+### Lust
 
 Boiling Crater - Lava Mollusk
 Spiral Shell - Magma Spawn
@@ -80,7 +72,7 @@ Crematory Passage - Volpyr
 Female Statue / Fire Fall - Succubus
 Egg Shrine - Fire Bird
 
-Pride
+### Pride
 
 Candy Booth - Gumble
 Bunker Club - Royal Guard
@@ -97,7 +89,7 @@ Animal Temple - Chimera
 A strange garden featuring a variety of roughly sculpted animal shapes scattered all around, though this place always gives you the impression something is moving in the corner of your eyes.
 
 Forsaken Portal - Abolished
-Starway that lead into a rather unsetling
+Stairway that lead into a rather unsettling portal
 
 
 Sloth
@@ -113,18 +105,18 @@ Chess Lake - Nightmare
 A frozen lake which has a chess board carved into it, having the black sqares as holes into the ice. Some ice made chess pieces are on the white tiles, like rooks and pawns etc., maybe not horses as they might make the impression that Impalers can be recruited from this dwelling.
 
 Ivy Maze - Impaler
-A maze kinda like in "The Shinning" movie, having the bushes almost white as they're covered with snow. This makes the link regarding Impaler's ivy like toungue and poisonous vine skill along with the natural vegetation, the bushes that forming the maze itself. Around corners there are pits of ice spikes, so make sure that you don't move too fast and get tricked right in by the slippery floor.
+A maze kinda like in "The Shinning" movie, having the bushes almost white as they're covered with snow. This makes the link regarding Impaler's ivy like tongue and poisonous vine skill along with the natural vegetation, the bushes that forming the maze itself. Around corners there are pits of ice spikes, so make sure that you don't move too fast and get tricked right in by the slippery floor.
 
-Water Park - Adaptation
+Water Park - Kraken
 Here's where all the fun is at! A blue colored spiral water slide, leading right into a pool of water that has a lot of deadly jellyfish in it. What more can you want during your vacation?
 
-Arctic Palace - Ice Demon
+Arctic Palace - Vehemoth
 A cool palace having a lot of ice spikes around and the main entrance being through the mouth of a demonic figure. This sure doesn't look like a very friendly place to visit.
 
 
-Wrath
+### Wrath
 
-Ink Pot - Mangler
+Ink Pot - Shadow Leech
 Bone Kennels - Cataract
 Guillotine Trap - Headless
 Leather Boot - Flayed
