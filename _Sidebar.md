@@ -15,4 +15,4 @@ Release
 Brainstorm
 * [Story](Story)
 * [Mounts](Mounts)
-* [Decentralization](Decentralization)
+* [Decentralized](Decentralized)
