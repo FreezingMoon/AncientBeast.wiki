@@ -1,6 +1,6 @@
 Edit: We went for [Nakama](https://heroiclabs.com) for the first stage.
 
-This document explains how the online multiplayer system
+This document explains how the decentralized online multiplayer system
 should work; Warning: first draft, very rough state atm.
 
 nodejs server(s) dealing with lobbies and matchmaking
