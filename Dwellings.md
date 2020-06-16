@@ -95,6 +95,7 @@ Stairway that lead into a rather unsettling portal
 ### Sloth
 
 Carrot Cottage - Snow Bunny
+
 Dried Aquarium - Blue Shrimp
 A rectangular glass tank, having the whole bottom covered with sand, some castle ruins on top of that, along with a few plants and such, but lacking any water in it.
 
