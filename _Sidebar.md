@@ -13,7 +13,6 @@ Release
 * [Videos](Videos)
 
 Brainstorm
-Expansion
 * [Expansion](Expansion)
 * [Story](Story)
 * [Mounts](Mounts)
