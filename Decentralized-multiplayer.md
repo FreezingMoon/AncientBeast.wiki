@@ -1,4 +1,4 @@
-Edit: Deprecated, we went for [Nakama](https://heroiclabs.com) implementation instead.
+Edit: We went for [Nakama](https://heroiclabs.com) for the first stage.
 
 This document explains how the online multiplayer system
 should work; Warning: first draft, very rough state atm.
