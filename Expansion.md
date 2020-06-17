@@ -30,4 +30,4 @@ Up to 4 Perk cards can be placed inside dwellings in order to affect the units o
 Units can also be obtained by trading, defeating enemies (prisoners of war or recruits) and even by looting enemy cities.
 After you defeat an enemy, you'll raid his lands, so you'll have to figure out based on what you've seen where he would have unit dwellings and hit them, receiving unit cards, perk cards or specific drops, depending on what's available. Hitting the Ancient would grant you plasma points that would otherwise have been given to the player from the land.
 
-Building a dwelling will have a crypto price and take a while. You can make multiple dwellings of the same creature, in order to generate more cards of it and even have alternative Perk card set-ups to choose from when materializing that unit.
+Building a dwelling will have a crypto price and take a while.
