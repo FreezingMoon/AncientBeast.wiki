@@ -13,6 +13,7 @@ There will also be a percentage tip recommended towards the game, but it will be
 ### Stage 2
 Each unit you materialize that you don't own cards of will have a small crypto price if it gets killed that will be deducted from your win. You'll also be able to tip the game project itself. You can obtain unit cards in various ways:
 purchasing them, winning matches (and taking prisoners), getting involved in various events, achieving certain thresholds unlocking certain achievements, or by crafting using obtained unit drops.
+Auto consuming of unit drops can be disable, gathering them instead, being consumable during each unit's own turn.
 
 ### Stage 3
 This game mode will have way more going on besides the combat system itself, as it will have a real world economy, allow constructing your city by making units unit dwellings and will allow crafting of Perk cards for gaining small advantages.
