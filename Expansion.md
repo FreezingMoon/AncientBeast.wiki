@@ -16,18 +16,25 @@ purchasing them, winning matches (and taking prisoners), getting involved in var
 Auto consuming of unit drops can be disable, gathering them instead, being consumable during each unit's own turn.
 
 ### Stage 3
-This game mode will have way more going on besides the combat system itself, as it will have a real world economy, allow constructing your city by making units unit dwellings and will allow crafting of Perk cards for gaining small advantages.
+This game mode will have way more going on besides the combat system itself, as it will have a real world economy, allow constructing your city by making units unit dwellings.
 Creatures that you don't own cards of and you materialize during combat will have a crypto fee from your potential win based on how often they're requested in general and the fee will be bigger if the unit dies in the battle (consider that you'll pay the creature's family).
 
 Units that die in combat are gone for good, meaning that you'll lose those creature cards. In the case of Dark Priests, they'll take some time to heal or even revive, but you can speed plasma points to speed up the process.
 
-You'll first pick the realm of choice (out of the 7 deadly sins) and choose where to build your Chapel (your Dark Priest dwelling) on one of the available spots from the 3x3 land. Each land will have an Ancient at a different spot, which is a big unit that will generate plasma for you, based on how many dwellings you have on that land and will also trade you some basic Perk or unit cards in exchange for unit drops that you own (obtained in various ways, mainly by winning battles, but also trading, gifts, achievements or events). You'll be able to unlock extra realms at a cost, which will also enable you to trade with other players through Ancients, being able to obtain advanced cards at varying prices.
+You'll first pick the realm of choice (out of the 7 deadly sins) and choose where to build your Chapel (your Dark Priest dwelling) on one of the available spots from the 3x3 land. Each land will have an Ancient at a different spot, which is a big unit that will generate plasma for you, based on how many dwellings you have on that land and will also trade you unit cards in exchange for unit drops that you own (obtained in various ways, mainly by winning battles, but also trading, gifts, achievements or events). You'll be able to unlock extra realms at a cost, which will also enable you to trade with other players through Ancients, being able to obtain cards at varying prices.
 
 The plasma is a vital resource for being able to combat, as it allows you to materialize units and also protects your summoner from harm, being able to last longer in battle.
-
-Up to 4 Perk cards can be placed inside dwellings in order to affect the units or even the structures themselves, so a perk card on chapel could affect the Dark Priest during combat by providing certain bonus to him or could protect the building itself from attacks in case of defeat during combat.
 
 Units can also be obtained by trading, defeating enemies (prisoners of war or recruits) and even by looting enemy cities.
 After you defeat an enemy, you'll raid his lands, so you'll have to figure out based on what you've seen where he would have unit dwellings and hit them, receiving unit cards, perk cards or specific drops, depending on what's available. Hitting the Ancient would grant you plasma points that would otherwise have been given to the player from the land.
 
 Building a dwelling will have a crypto price and take a while.
+
+### Stage 4
+You'll be able to acquire Perk cards which can be placed up to 4 inside dwellings in order to affect the units or even the structures themselves, so a perk card on Chapel could affect the Dark Priest during combat by providing certain bonus to him or could protect the building itself from attacks in case of defeat during combat.
+
+You'll be able to acquire them in various ways:
+- purchase basic ones from your Ancients, using collected unit drops
+- purchase them by trading with other players, more efficient if you have multiple Ancients
+- loot them from empty dwellings after defeating enemy players
+- receive them by taking part in special community events
