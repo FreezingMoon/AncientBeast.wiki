@@ -16,9 +16,9 @@ purchasing them, winning matches (and taking prisoners), getting involved in var
 
 ### Stage 3
 This game mode will have way more going on besides the combat system itself, as it will have a real world economy, allow constructing your city by making units unit dwellings and will allow crafting of Perk cards for gaining small advantages.
-Creatures that you don't own a dwelling of (or cards of) and you materialize during combat will cost based on how often they're requested in general and the fee will be bigger if the unit dies in the battle (consider that you'll pay the creature's family).
+Creatures that you don't own cards of and you materialize during combat will have a crypto fee from your potential win based on how often they're requested in general and the fee will be bigger if the unit dies in the battle (consider that you'll pay the creature's family).
 
-Units that you own dwellings of and do get killed in combat, will have a cooldown amount of time until you'll be able to materialize them for free again (besides the plasma cost itself).
+Units that you own dwellings of and get killed in combat, will have a cooldown amount of time until you'll be able to materialize them for free again (besides the plasma cost itself).
 
 You'll first pick the realm of choice (out of the 7 deadly sins) and choose where to build your Chapel (your Dark Priest dwelling) on one of the available spots from the 3x3 land. Each land will have an Ancient at a different spot, which is a big unit that will generate plasma for you, based on how many dwellings you have on that land and will also trade you some basic Perk or unit cards in exchange for unit drops that you own (obtained in various ways, mainly by winning battles, but also trading, gifts, achievements or events). You'll be able to unlock extra realms at a cost, which will also enable you to trade with other players through Ancients, being able to obtain advanced cards at varying prices.
 
@@ -28,3 +28,5 @@ Up to 4 Perk cards can be placed inside dwellings in order to affect the units o
 
 Units can also be obtained by trading, defeating enemies (prisoners of war or recruits) and even by looting enemy cities.
 After you defeat an enemy, you'll raid his lands, so you'll have to figure out based on what you've seen where he would have unit dwellings and hit them, receiving unit cards from living ones or even Perk cards if hitting the dwellings of units you have slain during the combat. Hitting the Ancient would grant you plasma points.
+
+Building a dwelling will have a crypto price and take a while. You can make multiple dwellings of the same creature, in order to generate more cards of it and even have alternative Perk card set-ups to choose from when materializing that unit.
