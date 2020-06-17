@@ -7,7 +7,7 @@ The Gas is the established crypto required to fuel the transfers, as miners will
 There's also potential for gaining sponsors (in exchange for displaying their banners in various places, like near nickname, in profile and during matches) or even establishing fan base of the players (as they could spectate your matches, perhaps by even paying for tickets). The player profiles might have a profitability bar, indicating efficiency (profit or loss) and could even showcase match replays, achievements, number of fans, sponsor banner and other stuff like that.
 
 ### Stage 1
-The winner will receive his cryptocoins back along with the ones from the loser, minus a Gas.
+The winner will receive his cryptocoins back along with the ones from the loser, minus the Gas fee.
 There will also be a percentage tip recommended towards the game, but it will be fully optional.
 
 ### Stage 2
