@@ -26,6 +26,7 @@ The plasma is a vital resource for being able to combat, as it allows you to mat
 
 Units can also be obtained by trading, defeating enemies (prisoners of war or recruits) and even by looting enemy cities.
 After you defeat an enemy, you'll raid his lands, so you'll have to figure out based on what you've seen where he would have unit dwellings and hit them, receiving unit cards, perk cards or specific drops, depending on what's available. Hitting the Ancient would grant you plasma points that would otherwise have been given to the player from the land.
+You'll have a couple of charges of vision and attacks, which you can use in dark places at risk, even multiple times on the same one, but you'll get the outcome when you're all finished.
 
 Building a dwelling will have a crypto price and take a while.
 
@@ -37,3 +38,6 @@ You'll be able to acquire them in various ways:
 - purchase them by trading with other players, more efficient if you have multiple Ancients
 - loot them from empty dwellings after defeating enemy players
 - receive them by taking part in special community events
+
+### Stage 5
+Adventure map! Players will be able to construct their cities in bigger maps, so raiding enemies will need to move around and find the stuff that they're looking for.
