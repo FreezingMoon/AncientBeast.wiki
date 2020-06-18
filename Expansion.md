@@ -40,4 +40,7 @@ You'll be able to acquire them in various ways:
 - receive them by taking part in special community events
 
 ### Stage 5
-Adventure map! Players will be able to construct their cities in bigger maps, so raiding enemies will need to move around and find the stuff that they're looking for.
+Adventure map! Players will be able to have avatars and move around a virtual world, encountering others and being able to challenge them to duels or just chat.
+
+### Stage 6
+Integration into other virtual worlds, like perhaps https://decentraland.org
