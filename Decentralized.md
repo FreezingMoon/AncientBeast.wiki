@@ -9,6 +9,7 @@ https://3box.io/0x21f53db4d2eacde70a2e4f0407d073c971ec1a33
 
 ### Security
 https://itnext.io/making-a-multiplayer-blockchain-game-using-phaser-nodejs-and-ethereum-pt-1-d967aa714efe
+https://docs.ethhub.io/built-on-ethereum/games/what-is-blockchain-gaming
 
 ### Old draft (must revamp)
 This document explains how the decentralized online multiplayer system
