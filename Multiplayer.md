@@ -15,6 +15,8 @@ This mode will have a small price tag of $3/month per unlocked unit set. This is
 https://3box.io/hub
 https://3box.io/products/profiles
 https://github.com/3box/3box-dapp
+https://github.com/heroiclabs/nakama/issues/436
+https://3box.io/0x21f53db4d2eacde70a2e4f0407d073c971ec1a33
 
 #### For betting
 https://github.com/CodinMaster/Crypto-Car-Battle
