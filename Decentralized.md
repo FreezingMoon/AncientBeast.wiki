@@ -1,5 +1,16 @@
 Edit: We went for [Nakama](https://heroiclabs.com) for the first stage to get things going.
 
+### For profiles, maybe link with Nakama?
+https://3box.io/hub
+https://3box.io/products/profiles
+https://github.com/3box/3box-dapp
+https://github.com/heroiclabs/nakama/issues/436
+https://3box.io/0x21f53db4d2eacde70a2e4f0407d073c971ec1a33
+
+### Security
+https://itnext.io/making-a-multiplayer-blockchain-game-using-phaser-nodejs-and-ethereum-pt-1-d967aa714efe
+
+### Old draft (must revamp)
 This document explains how the decentralized online multiplayer system
 should work; Warning: first draft, very rough state atm.
 
