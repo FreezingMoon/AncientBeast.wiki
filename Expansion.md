@@ -46,7 +46,7 @@ A. Players will be able to have avatars and move around a virtual world, encount
 
 B. Or they'll be able to construct their cities in bigger maps, so raiding enemies will need to move around and find the stuff that they're looking for.
 
-Regardless, we'll probably be using [Tiled](https://www.mapeditor.org) map editor in the pipeline until we'll ideally find a browser based alternative to it.
+We'll probably be using [Tiled](https://www.mapeditor.org) map editor in the pipeline until we'll ideally find a browser based alternative.
 
 ### Stage 6
 Integration into other virtual worlds, like perhaps https://decentraland.org
