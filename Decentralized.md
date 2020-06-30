@@ -59,6 +59,11 @@ resume properly and that the faulty peers are sanctioned
 This would allow for a decentralized account system
 * https://3box.io/products/profiles
 
+Library that deals with p2p connections and more
+* https://libp2p.io/
+* https://github.com/libp2p/libp2p
+* https://github.com/libp2p/js-libp2p
+
 Implementation references
 * https://ssbc.github.io/secure-scuttlebutt
 * https://github.com/Happy0/ssb-chess
