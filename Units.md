@@ -43,5 +43,5 @@ Animation
 =========
 Each creature is 3d modeled using Blender. We're rendering each action into a sprite sheet, using our custom Blender add-on called Spritify https://github.com/FreezingMoon/Spritify
 
-https://youtu.be/o05kiVoB2oY
-https://youtu.be/uDqjIdI4bF4
+* https://youtu.be/o05kiVoB2oY
+* https://youtu.be/uDqjIdI4bF4
