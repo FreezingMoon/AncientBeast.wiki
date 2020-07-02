@@ -8,12 +8,12 @@ Sets
 This game project strives for 3 sets of units, each having creatures from 7 realms that range from 7 level types, plus a few other creatures that summoners (materializing the creatures) or summons (creatures by a materialized creature).
 That means over 150 units, hence the need of this document, which will hopefully serve as an overall guideline.  
 //TODO: as a reference, mention how many playable characters some of the other reference games have, like HoMM3/Dota2/LoL
-//TODO: perhaps include sets here and deprecate the other page https://github.com/FreezingMoon/AncientBeast/wiki/Faction-realms
+//TODO: perhaps include sets here and deprecate the other page https://github.com/FreezingMoon/AncientBeast/wiki/Factions
 
 Role
 ====
 Each unit should nicely fill into an available position from a certain realm and set, adhering to that specific theme and fulfilling an unique role during combat, essentially filling a void, by providing something that other creatures do not.
-Every unit should have a recognizable outline while the amount of details and color pallet is not overdone, also exaggerations are definitely a very nice touch. A great video on that https://www.youtube.com/watch?v=8wm9ti-gzLM  
+Every unit should have a recognizable outline while the amount of details and color pallet is not overdone, also exaggerations are definitely a very nice touch. A great video on that https://youtu.be/8wm9ti-gzLM
 //TODO: talk about generic roles in eSport games, especially in mobas
 
 Size
