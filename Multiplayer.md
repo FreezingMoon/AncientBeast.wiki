@@ -10,7 +10,7 @@ All the players will have access to the same units, there's basically nothing to
 You'll search for games automatically, fighting players within your MMR range, so you'll earn or lose MMR and move along the ladder. Each month there will be prizes for top players.
 This mode will have a small price tag of $3/month per unlocked unit set. This is in order to support development, also make players take the ranked more seriously and most importantly, to avoid malicious accounts or spam bots.
 
-#### Betting
+### Betting
 https://github.com/CodinMaster/Crypto-Car-Battle
 https://github.com/ethereum/web3.js
 https://webmonetization.org
