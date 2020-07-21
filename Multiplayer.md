@@ -18,7 +18,7 @@ The idea is rather simple:
 - will need to confirm email addresses
 - should eventually reach a certain involvement to cut down on the bots until having duels
 - first player creates special duel type of match, placing an ETH amount on it by using [Metamask](https://metamask.io)
-- second player is able to join that match by also using metamask, depositing the same amount
+- second player is able to join that match by also using [Metamask](https://metamask.io), depositing the same amount
 - the 1vs1 match takes place and the winner takes the overall sum, minus network gas fees
 - project should either take a mandatory cut (10%) or just have that as suggested donation
 
