@@ -1,3 +1,7 @@
+*early brainstorm stuff*
+
+An approach similar to this would have been interesting https://rotoview.com 
+
 - move around phone to pan around the zoomed combat field
 - could be done in landscape mode as well, a step forward an AR/VR experience
 
