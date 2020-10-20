@@ -64,6 +64,7 @@ Library that deals with p2p connections and more
 * https://libp2p.io/
 * https://github.com/libp2p/libp2p
 * https://github.com/libp2p/js-libp2p
+* https://github.com/trufflesuite/ganache
 
 Implementation references
 * https://github.com/alto-io/game3.js
