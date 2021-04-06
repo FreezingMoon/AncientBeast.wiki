@@ -31,7 +31,7 @@ Feel free to register an account if needed in order to contribute feedback, idea
 You can submit sketches, wips, final works in several ways, just do it:
 * [dA group folder](https://www.deviantart.com/ancient-beast/gallery/24087810/Combat-Locations)
 * [respective GitHub issue](https://github.com/FreezingMoon/AncientBeast/projects/7)
-* [#artist-hangour Discord channel](https://discord.gg/enyrVER)
+* [#artist-hangout Discord channel](https://discord.gg/enyrVER)
 * [email it to me](mailto:DreadKnight@FreezingMoon.org?Subject=New%20combat%20location!)
 
 Send over images, credits, blend files, either packed within or just make a zip file with everything.
