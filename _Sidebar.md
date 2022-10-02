@@ -3,6 +3,7 @@ Development
 * [Locations](Locations)
 * [Factions](Factions)
 * [Tools](Tools)
+* [Token](Token)
 
 Gameplay
 * [Tutorial](Tutorial)
