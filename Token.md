@@ -1,4 +1,4 @@
-Our utility project token is called [XatteR](https://MintMe.com/token/XatteR), it's deployed on the [MintMe](https://MintMe.com) network, which is a fork of Ethereum.
+Our utility project token is called [XatteR](https://MintMe.com/token/XatteR), it's deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org).
 
 Name comes from "matter" combined with "X" to represent the mistery factor of this new element, as it can be easily manipulated (alchemy) using Dark Priest Godlets into pretty much any existing element in order to materialize playable units (or even used for building structures and unit dwellings in the first upcoming expansion of the game).
 
