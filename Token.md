@@ -1,4 +1,4 @@
-Our utility project token is called [XatteR](https://MintMe.com/token/XatteR), it's deployed on the [MintMe](https://MintMe.com) network, which is a fork of the well known [Ethereum](https://ethereum.org) blockchain.
+Our utility project token is called [XatteR](https://MintMe.com/token/XatteR), it's deployed on the [MintMe](https://MintMe.com) network, which is a fork of the popular [Ethereum](https://ethereum.org) blockchain.
 
 Here's a [referral](https://www.mintme.com/token/XatteR/invite) to the MintMe website: https://www.mintme.com/token/XatteR/invite - making use of it can help the project!
 
