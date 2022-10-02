@@ -1,4 +1,4 @@
-Ideally these game dev related news websites should be poked at whenever there's a big new release, provided they don't pick up that news themselves, as it happened before in some cases, otherwise will just provide them with a PR (Press Release).
+These game dev related news websites should be poked at whenever there's a big new release, provided they don't pick up that news themselves, as it happened before in some cases, otherwise will just provide them with a PR (Press Release).
 
 Name | Website | Notes | Email
 ---|---|---|---
