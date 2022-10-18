@@ -6,7 +6,7 @@ The name comes from "matter" combined with "X" to represent the mistery factor o
 
 The symbol of the token is "XTR", as the double _t_'s get merged into bigger one and the last _R_ is capitalized, dropping the vocals (_a_ and _e_).
 
-The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, which can be found over [here](https://www.mintme.com/token/XatteR) at the bottom once you click "Show stats".
+The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, which can be found [here](https://www.mintme.com/token/XatteR) at the bottom once you click "Show stats".
 You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). The blockchain explorer for MintMe network can be found over [here](https://www.mintme.com/explorer).
 
 Here are two guides on now to add MintMe network (and the token) to MetaMask:
