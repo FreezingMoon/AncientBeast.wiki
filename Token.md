@@ -1,31 +1,37 @@
-Our utility project token is called [XatteR](https://MintMe.com/token/XatteR), it's deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain.
+###Info
+Our utility project token is called [XatteR](https://MintMe.com/token/XatteR), it's deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years.
 
+###Referral
 [Referral](https://mintme.com/token/XatteR/invite) to the MintMe website: https://www.mintme.com/token/XatteR/invite - making use of it can help the project!
 
+###Name
 The name comes from "matter" combined with "X" to represent the mistery factor of this new element, as it can be easily manipulated (alchemy) using Dark Priest's Godlets (the gauntlets) into pretty much any existing element in order to materialize most of the playable units (or used for building structures and unit dwellings in the first upcoming expansion of the game).
 
+###Symbol
 The symbol of the token is "XTR", as the double _t_'s get merged into bigger one and the last _R_ is capitalized, dropping the vocals (_a_ and _e_).
 
+###Contract
 The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, which can be found [here](https://www.mintme.com/token/XatteR) at the bottom once you click "Show stats".
-You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well).
 
+###Explorer
 The blockchain explorer for the MintMe network can be found over [here](https://www.mintme.com/explorer).
 
-Here are two guides on now to add MintMe network (and the token) to MetaMask:
+###Wallets
+You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). Here are two guides on now to add MintMe network (and the token) to MetaMask:
 - https://www.mintme.com/kb/How-can-I-add-my-token-to-a-Metamask-wallet
 - https://www.coincarp.com/chainlist/mintme-coin
 
-Listings:
+###Listings
 - https://www.mintme.com/token/XatteR
 - https://nomics.com/assets/xatter-xatter
 - https://coinpaprika.com/coin/xtr-xatter
 
-Faucets:
+###Faucets
 - https://odcrypto.co.in
 - https://earnerschannel.cf/list.php
 - https://faucet.minemint.app
 
-Exchanges:
+###Exchanges
 - https://www.mintme.com/token/XatteR/trade
 - https://mypeppermint.me/swap
 - https://1000x.ch/swap
