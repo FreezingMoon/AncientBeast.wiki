@@ -17,7 +17,7 @@ The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, whic
 The blockchain explorer for the MintMe network can be found over [here](https://www.mintme.com/explorer).
 
 ### Wallets
-You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). Here are two guides on now to add MintMe network (and the token) to MetaMask:
+You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). Here are two guides on now to add MintMe network (and the token) to MetaMask wallet:
 - https://www.mintme.com/kb/How-can-I-add-my-token-to-a-Metamask-wallet
 - https://www.coincarp.com/chainlist/mintme-coin
 
