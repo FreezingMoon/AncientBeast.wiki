@@ -11,7 +11,7 @@ The name comes from "matter" combined with "X" to represent the mistery factor o
 The symbol of the token is "XTR", as the double _t_'s get merged into bigger one and the last _R_ is capitalized, dropping the vocals (_a_ and _e_).
 
 ### Contract
-The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, which can be found [here](https://www.mintme.com/token/XatteR) at the bottom once you click "Show stats".
+The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, which can also be found [here](https://www.mintme.com/token/XatteR).
 
 ### Explorer
 The blockchain explorer for the MintMe network can be found over [here](https://www.mintme.com/explorer).
