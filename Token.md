@@ -1,5 +1,5 @@
 ### Info
-Our utility project token is called [XatteR](https://MintMe.com/token/XatteR), it's deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years. Value target goal: 1 XTR = $123 USD
+Our utility project token is called [**XatteR**](https://MintMe.com/token/XatteR), it's deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years. Value target goal: 1 XTR = $123 USD
 
 ### Referral
 [Referral](https://mintme.com/token/XatteR/invite) to the MintMe website: https://www.mintme.com/token/XatteR/invite - making use of it can help the project!
