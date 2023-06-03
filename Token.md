@@ -8,7 +8,7 @@ Our utility project token is called [XatteR](https://MintMe.com/token/XatteR), i
 The name comes from "matter" combined with "X" to represent the mystery factor of this new element, as it can be easily manipulated (alchemy) using Dark Priest's Godlets (the gauntlets) into pretty much any existing element in order to materialize most of the playable units (or used for building structures and unit dwellings in the first upcoming expansion of the game).
 
 ### Symbol
-The symbol of the token is "XTR", as the double _t_'s get merged into bigger one and the last _R_ is capitalized, dropping the vocals (_a_ and _e_).
+The symbol of the token is "**XTR**", as the double _t_'s get merged into bigger one and the last _R_ is capitalized, dropping the vocals (_a_ and _e_).
 
 ### Contract
 The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, which can also be found [here](https://www.mintme.com/token/XatteR).
