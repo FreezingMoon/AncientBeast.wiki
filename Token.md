@@ -18,6 +18,7 @@ The blockchain explorer for the MintMe network can be found over [here](https://
 
 ### Bounties
 You can earn XatteR by fixing project issues that are labeled as `bounty`, which you can find [here](https://github.com/FreezingMoon/AncientBeast/issues?q=is%3Aissue+is%3Aopen+label%3Abounty).
+
 They have amount awarded indicated in the title, for example `[bounty: 5 XTR]`.
 
 ### Wallets
