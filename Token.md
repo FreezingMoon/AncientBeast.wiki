@@ -16,6 +16,9 @@ The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, whic
 ### Explorer
 The blockchain explorer for the MintMe network can be found over [here](https://www.mintme.com/explorer).
 
+### Bounties
+You can earn XatteR by fixing project issues labeled `[bounty](https://github.com/FreezingMoon/AncientBeast/issues?q=is%3Aissue+is%3Aopen+label%3Abounty)` which have amount awarded indicated in title.
+
 ### Wallets
 You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). Here are two guides on now to add MintMe network (and the token) to MetaMask wallet:
 - https://www.mintme.com/kb/How-can-I-add-my-token-to-a-Metamask-wallet
