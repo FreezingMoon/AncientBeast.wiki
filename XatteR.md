@@ -1,1 +1,1 @@
-[XatteR](https://mintme.com/token/XatteR) is our utility token. You can read more about it over here: [Token].
+[XatteR](https://mintme.com/token/XatteR) is our utility token. You can read more about it over here: [Token](Token).
