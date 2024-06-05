@@ -4,7 +4,7 @@ Development
 * [Factions](Factions)
 * [Tools](Tools)
 * [Token](Token)
-* [Xatter](XatteR)
+* [XatteR](XatteR)
 
 Gameplay
 * [Tutorial](Tutorial)
