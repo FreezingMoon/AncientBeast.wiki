@@ -21,7 +21,7 @@ You can earn XatteR by fixing project issues that are labeled as `bounty`, which
 They have amount awarded indicated in the title, for example `[bounty: 5 XTR]`.
 
 ### Utility
-Besides being an essential tool for on-boarding project investors via [markets](https://www.mintme.com/token/XatteR/MINTME/trade), serving up [bounties](https://github.com/FreezingMoon/AncientBeast/wiki/Token#bounties) to contributors and for marketing purposes, the token's ultimate goal will be to have in-game utility and given time, even become a vital part of gameplay for upcoming expansions, being the blood of those mods, while always keeping the vanilla version of the game fully free of any type of pay-to-play or pay-to-win elements, allowing for vanity items and customization _at most_.    
+Besides being an essential tool for on-boarding project [investors](https://www.mintme.com/token/XatteR/MINTME/trade), serving up [bounties](https://github.com/FreezingMoon/AncientBeast/wiki/Token#bounties) to contributors and for marketing purposes, the token's ultimate goal will be to have in-game utility and given time, even become a vital part of gameplay for upcoming expansions, being the blood of those mods, while always keeping the vanilla version of the game fully free of any type of pay-to-play or pay-to-win elements, allowing for vanity items and customization _at most_.    
 You can read about a brief overview of what's planned in its the dedicated page: [XatteR](XatteR).
 
 ### Wallets
