@@ -34,11 +34,6 @@ You can use the token with MetaMask and pretty much any wallet that supports ERC
 - https://nomics.com/assets/xatter-xatter
 - https://coinpaprika.com/coin/xtr-xatter
 
-### Faucets
-- https://odcrypto.co.in
-- https://earnerschannel.cf/list.php
-- https://faucet.minemint.app
-
 ### Exchanges
 - https://www.mintme.com/token/XatteR/trade
 - https://mypeppermint.me/swap
