@@ -42,4 +42,5 @@ You can use the token with MetaMask and pretty much any wallet that supports ERC
 ### Exchanges
 - https://www.mintme.com/token/XatteR/trade
 - https://mypeppermint.me/swap
+- https://www.dogswap.xyz
 - https://1000x.ch/swap
