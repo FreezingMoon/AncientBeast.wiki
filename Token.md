@@ -26,7 +26,7 @@ You can read about a brief overview of what's planned in its the dedicated page:
 
 ### Wallets
 You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). Here are two guides on now to add MintMe network (and the token) to MetaMask wallet:
-- https://www.mintme.com/kb/How-can-I-add-my-token-to-a-Metamask-wallet
+- https://www.mintme.com/kb/How-to-add-a-token-to-Metamask-wallet
 - https://www.coincarp.com/chainlist/mintme-coin
 
 ### Listings
