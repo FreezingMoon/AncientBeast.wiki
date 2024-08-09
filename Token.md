@@ -30,7 +30,8 @@ You can use the token with MetaMask and pretty much any wallet that supports ERC
 You can earn XatteR by fixing project issues that are labeled as `bounty`, which you can find listed over [here](https://github.com/FreezingMoon/AncientBeast/issues?q=is%3Aissue+is%3Aopen+label%3Abounty).  
 They have amount awarded indicated in the title, for example `[bounty: 5 XTR]`.
 
-If you're a coder or artist looking to receive a bounty after contributing to the project, you can register on [MintMe](https://www.mintme.com/token/XatteR/invite) and deposit there directly using the corresponding deposit address for XatteR token from your wallet, but you would need to acquire some XatteR first in order to have it show up in the wallet, doing either one of the following:
+If you're a coder or artist looking to receive a bounty after contributing to the project, you can register on [MintMe](https://www.mintme.com/token/XatteR/invite) and deposit there directly using the corresponding deposit address for XatteR token from your wallet, but first you would need to get XatteR listed in your wallet, by doing either one of the following:
+- click the "Follow" button over [here](https://www.mintme.com/token/XatteR)
 - do the steps required for the Airdrop
 - buy some XatteR from the open market
 - receive some after donating some MintMe
