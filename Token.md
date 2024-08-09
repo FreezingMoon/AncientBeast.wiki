@@ -21,7 +21,7 @@ Besides being an essential tool for on-boarding project [investors](https://www.
 You can read about a brief overview of what's planned in its the dedicated page: [XatteR](XatteR).
 
 ### Wallets
-#### Official
+#### MintMe
 These are the official MintMe wallets that you can use directly:
 - https://www.mintme.com/token/XatteR/invite
 - https://www.mintme.com/web-wallet
