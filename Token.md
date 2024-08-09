@@ -29,10 +29,11 @@ You can use the token with MetaMask and pretty much any wallet that supports ERC
 - https://www.mintme.com/kb/How-to-add-a-token-to-Metamask-wallet
 - https://www.coincarp.com/chainlist/mintme-coin
 
-You could also register on [MintMe](https://www.mintme.com/token/XatteR/invite) and deposit there directly using the corresponding deposit address from your wallet, but you would need to acquire some XatteR first in order to have it show up in the wallet, doing either one of the following:
+You could also register on [MintMe](https://www.mintme.com/token/XatteR/invite) and deposit there directly using the corresponding deposit address for XatteR token from your wallet, but you would need to acquire some XatteR first in order to have it show up in the wallet, doing either one of the following:
 - do the steps required for the Airdrop
-- buy some from the open market
-- receive some after donating MintMe
+- buy some XatteR from the open market
+- receive some after donating some MintMe
+- get tipped after commenting on a post
 
 
 ### Listings
