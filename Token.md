@@ -21,10 +21,15 @@ Besides being an essential tool for on-boarding project [investors](https://www.
 You can read about a brief overview of what's planned in its the dedicated page: [XatteR](XatteR).
 
 ### Wallets
+#### Official
+These are the official MintMe wallets that you can use directly:
+- https://www.mintme.com/token/XatteR/invite
+- https://www.mintme.com/web-wallet
+
+#### ERC20
 You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). Here are two guides on now to add MintMe network (and the token) to MetaMask wallet:
 - https://www.mintme.com/kb/How-to-add-a-token-to-Metamask-wallet
 - https://www.coincarp.com/chainlist/mintme-coin
-
 
 ### Bounties
 You can earn XatteR by fixing project issues that are labeled as `bounty`, which you can find listed over [here](https://github.com/FreezingMoon/AncientBeast/issues?q=is%3Aissue+is%3Aopen+label%3Abounty).  
