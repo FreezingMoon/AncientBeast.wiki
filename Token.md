@@ -31,7 +31,7 @@ You can use the token with MetaMask and pretty much any wallet that supports ERC
 - https://www.mintme.com/kb/How-to-add-a-token-to-Metamask-wallet
 - https://www.coincarp.com/chainlist/mintme-coin
 
-After adding the MintMe network and switching to it according to the guide, you would still need to manually add our XatteR token by adding new token and pasting the [contract address](https://github.com/FreezingMoon/AncientBeast/wiki/Token#contract) provided here](https://www.mintme.com/token/XatteR).
+After adding the MintMe network and switching to it according to the guide, you would still need to manually add our XatteR token by adding new token and pasting the [contract address](https://github.com/FreezingMoon/AncientBeast/wiki/Token#contract) provided [here](https://www.mintme.com/token/XatteR).
 
 ### Bounties
 You can earn XatteR by fixing project issues that are labeled as `bounty`, which you can find listed over [here](https://github.com/FreezingMoon/AncientBeast/issues?q=is%3Aissue+is%3Aopen+label%3Abounty).  
