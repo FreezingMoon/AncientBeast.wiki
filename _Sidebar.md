@@ -3,11 +3,15 @@ Development
 * [Locations](Locations)
 * [Factions](Factions)
 * [Tools](Tools)
-* [XatteR](XatteR)
+
 
 Gameplay
 * [Tutorial](Tutorial)
 * [Multiplayer](Multiplayer)
+
+Tokens
+* [XatteR](XatteR)
+* [BEAST](BEAST)
 
 Release
 * [Websites](Websites)
