@@ -2,7 +2,7 @@
 Our utility project token is called [**XatteR**](https://MintMe.com/token/XatteR), deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years. This token is meant to be stable in value.
 
 ### Referral
-[Referral](https://mintme.com/token/XatteR/invite) to the MintMe website: https://www.mintme.com/token/XatteR/invite - making use of it can help the project!
+[Referral](https://mintme.com/token/XatteR/invite) to the MintMe website: https://mintme.com/token/XatteR/invite - making use of it can help the project!
 
 ### Name
 The name comes from "matter" combined with "X" to represent the mystery factor of this new element, as it can be easily manipulated (alchemy) using Dark Priest's Godlets (the gauntlets) into pretty much any existing element in order to materialize most of the playable units (or used for building structures and unit dwellings in the first upcoming expansion of the game).
@@ -23,13 +23,13 @@ You can read about a brief overview of what's planned in its the dedicated page:
 ### Wallets
 #### MintMe
 These are the official MintMe wallets that you can use directly:
-- https://www.mintme.com/token/XatteR/invite
-- https://www.mintme.com/web-wallet
+- https://mintme.com/token/XatteR/invite
+- https://mintme.com/web-wallet
 
 #### ERC20
 You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). Here are two guides on now to add MintMe network (and the token) to MetaMask wallet:
-- https://www.mintme.com/kb/How-to-add-a-token-to-Metamask-wallet
-- https://www.coincarp.com/chainlist/mintme-coin
+- https://mintme.com/kb/How-to-add-a-token-to-Metamask-wallet
+- https://coincarp.com/chainlist/mintme-coin
 
 After adding the MintMe network and switching to it according to the guide, you would still need to manually add our XatteR token by adding a new token and pasting the [contract address](https://github.com/FreezingMoon/AncientBeast/wiki/Token#contract) provided [here](https://www.mintme.com/token/XatteR).
 
@@ -45,7 +45,7 @@ If you're looking to receive a bounty after contributing to the project, you can
 - https://coinpaprika.com/coin/xtr-xatter
 
 ### Exchanges
-- https://www.mintme.com/token/XatteR/trade
+- https://mintme.com/token/XatteR/trade
 - https://mypeppermint.me/swap
-- https://www.dogswap.xyz
+- https://dogswap.xyz
 - https://1000x.ch/swap
