@@ -1,5 +1,5 @@
 ### Info
-Our utility project token is called [**XatteR**](https://MintMe.com/token/XatteR), deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years. This token is meant to be stable.
+Our utility project token is called [**XatteR**](https://MintMe.com/token/XatteR), deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years. This token is meant to be stable in value.
 
 ### Referral
 [Referral](https://mintme.com/token/XatteR/invite) to the MintMe website: https://www.mintme.com/token/XatteR/invite - making use of it can help the project!
