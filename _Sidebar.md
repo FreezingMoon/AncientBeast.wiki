@@ -3,7 +3,6 @@ Development
 * [Locations](Locations)
 * [Factions](Factions)
 * [Tools](Tools)
-* [Token](Token)
 * [XatteR](XatteR)
 
 Gameplay
