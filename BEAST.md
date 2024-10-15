@@ -1,0 +1,1 @@
+This is an upcoming project token complementary to [XatteR](XatteR), deployed on Polygon blockchain, as part of [https://qacc.giveth.io](q/acc) (Quadratic Accelerator). Unlike [XatteR](XatteR), this is not a meme token and will aim for overall different utility. The project can greatly fluctuate in price, as it will not aim for low price and stability.
