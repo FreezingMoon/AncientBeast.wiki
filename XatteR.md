@@ -45,6 +45,6 @@ If you're looking to receive a bounty after contributing to the project, you can
 
 ### Exchanges
 - https://mintme.com/token/XatteR/trade
-- https://mypeppermint.me/swap
 - https://dogswap.xyz
+- https://mypeppermint.me/swap
 - https://1000x.ch/swap
