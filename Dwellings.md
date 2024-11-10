@@ -23,7 +23,7 @@ Pros:
 
 Cons:
 - no 3d models available for download
-- limited amount of edits for free
+- limited amount of edits at free tier
 
 ## Avarice
 
