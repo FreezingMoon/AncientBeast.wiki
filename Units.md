@@ -57,7 +57,7 @@ Animation for the basic attack and some of the abilities will probably require s
 
 ## References
 These games should be carefully observed regarding animation style:
-* Iratus: Lord of the Dead - [Steam](https://store.steampowered.com/app/807120/Iratus_Lord_of_the_Dead)
+* Iratus: Lord of the Dead - [Steam](https://store.steampowered.com/app/807120/Iratus_Lord_of_the_Dead), [Gameplay](https://www.youtube.com/watch?v=jkjSpdPSXuw), [Gameplay](https://www.youtube.com/watch?v=9eLYs1fAz2o)
 * Heroes of Might and Magic 3 - [Wikipedia](https://en.wikipedia.org/wiki/Heroes_of_Might_and_Magic_III)
 
 ## Workaround
