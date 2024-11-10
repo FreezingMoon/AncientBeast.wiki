@@ -11,7 +11,7 @@ Pros:
 - can download the 3d models
 
 Cons:
-- can't further tweak specific prototype via text prompt
+- no prompt refines
 - daily usage limit
 - no way to upgrade
 
