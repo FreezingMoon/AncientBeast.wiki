@@ -1,7 +1,7 @@
 Unit dwelling structures will be used in the first [expansion](https://github.com/FreezingMoon/AncientBeast/wiki/Expansion) of the game, which will add town building in order to generate units and required resources.
 
 The structures can be prototyped using various AI tools. If you manage good structures that would fit the project, feel free to contribute them. You can also improve on existing prototype ideas or refine the existing ones using open source software.
-Note that you can manually combine multiple creations together if needed at times in order to elaborate easier.
+Note that you can manually combine multiple creations together if needed at times.
 
 ### [Genie](https://lumalabs.ai/genie)
 Pros:
@@ -9,6 +9,7 @@ Pros:
 - can choose to detail a model
 - nice turn table animations
 - can download the 3d models
+
 Cons:
 - can't further tweak specific prototype via text prompt
 - daily usage limit
@@ -19,6 +20,7 @@ Pros:
 - allows for fine tuning of models based on prompt
 - has multiple decently priced upgrade option
 - allows for image upload (non-free though)
+
 Cons:
 - no 3d models available for download
 - limited amount of edits for free
