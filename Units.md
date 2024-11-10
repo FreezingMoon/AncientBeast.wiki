@@ -50,7 +50,7 @@ These actions will usually be required:
 
 ## Notes
 There will probably be a few more bonus animations, like taunts, cheering, sad and such.
-Walking animation should be done (probably) only forward, even if units can walk diagonally-up/down (need to investigate!).
+Walking animation should be done only forward, even if units can walk diagonally-up/down (need to investigate!).
 Animation for the basic attack and some of the abilities will probably require sprites for 3 directions: forward, diagonally-up and diagonally-down, since most units cannot attack directly up or down.
 
 //TODO: add technical specs
