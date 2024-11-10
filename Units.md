@@ -35,9 +35,9 @@ Due to the fact that we're reusing mirrored left/right and diagonals mirrored sp
 Creatures should have recognizable negative shape and should properly differentiate themselves from other existing ones. They shouldn't be bloated with too many attention drawing tiny details and it should be fairly obvious overall what they're capable of, as well as to which realm they belong to. A great video about how to design character design can be found here https://youtu.be/8wm9ti-gzLM
 
 # Animation
-Each playable unit should have its [cardboard](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/autoload/phaser/units/cardboards) converted into a spritesheet that exposes all the elements composed of individually and can be used with skeletal based 2d animation software.
+Each playable unit should have its [cardboard](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/autoload/phaser/units/cardboards) converted into a spritesheet that nicely exposes all the parts, keeping in mind any existing overlaps in the cardboard.
 
-We'll mainly be using [Rive](https://rive.app) for animating units, as it's free, allows for unlimited files, has agile development, strong community and provides both desktop clients plus easily accessible web based version.
+We'll mainly be using [Rive](https://rive.app) for animating units using 2d rigs and skeletons, as the app has nice free version, allows for unlimited files, has agile development, strong community and provides both desktop clients plus easily accessible web based version. Keep in mind that Rive can handle deformations.
 
 These actions will usually be required:
 - idle
