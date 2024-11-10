@@ -1,4 +1,29 @@
-### Avarice
+Unit dwelling structures will be used in the first [expansion](https://github.com/FreezingMoon/AncientBeast/wiki/Expansion) of the game, which will add town building in order to generate units and required resources.
+
+The structures can be prototyped using various AI tools. If you manage good structures that would fit the project, feel free to contribute them. You can also improve on existing prototype ideas or refine the existing ones using open source software.
+Note that you can manually combine multiple creations together if needed at times in order to elaborate easier.
+
+### [Genie](https://lumalabs.ai/genie)
+Pros:
+- easily generates prototypes
+- can choose to detail a model
+- nice turn table animations
+- can download the 3d models
+Cons:
+- can't further tweak specific prototype via text prompt
+- daily usage limit
+- no way to upgrade
+
+### [ChatGPT](https://chatgpt.com)
+Pros:
+- allows for fine tuning of models based on prompt
+- has multiple decently priced upgrade option
+- allows for image upload (non-free though)
+Cons:
+- no 3d models available for download
+- limited amount of edits for free
+
+## Avarice
 
 Piggy Bank - Swine Thug
 Them pigs really learned their lesson, no longer giving in to the big bad wolf. Their houses are now made out of state of the art adamantium safes, with roofs on top!
@@ -22,7 +47,7 @@ Tribute Altar - Golden Wyrm
 Rumor has it that each time someone passes by this place, he must throw a coin at it, otherwise a great force will wield the huge axe and cut him in half in a flash.
 
 
-### Envy
+## Envy
 
 Chickin Farm - Cycloper
 This could be a laboratory, having a femur bone fence surrounding it.
@@ -45,7 +70,7 @@ Sliced Canyon - Spikes
 
 Grotesque/Grave Cavern - Batmadillo
 
-### Gluttony
+## Gluttony
 
 Fungal Throne - Toxic Shroom
 This funny chair might seem like a cool place to sit and relax, but when you'll get up, you won't get very far. Ingenious a trap designed by the shrooms, which will consume your corpse.
@@ -65,7 +90,7 @@ Waterfall Den - Moss Hound
 A forest having a small glade, with a dead tree in the middle, having butterflies in it. The forest is so tick that the trees are forming a wall, the only visible entrance appears to be a wolf shaped den.
 
 
-### Lust
+## Lust
 
 Boiling Crater - Lava Mollusk
 
@@ -83,7 +108,7 @@ Female Statue / Fire Fall - Succubus
 
 Egg Shrine - Fire Bird
 
-### Pride
+## Pride
 
 Candy Booth - Gumble
 
@@ -105,7 +130,7 @@ Forsaken Portal - Abolished
 Stairway that lead into a rather unsettling portal
 
 
-### Sloth
+## Sloth
 
 Carrot Cottage - Snow Bunny
 
@@ -128,7 +153,7 @@ Arctic Palace - Vehemoth
 A cool palace having a lot of ice spikes around and the main entrance being through the mouth of a demonic figure. This sure doesn't look like a very friendly place to visit.
 
 
-### Wrath
+## Wrath
 
 Ink Pot - Shadow Leech
 
