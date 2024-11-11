@@ -55,12 +55,11 @@ Chickin Farm - Cycloper
 This could be a laboratory, having a femur bone fence surrounding it.
 
 Mystic Tent - Mr. Stitches
+A very ragged tent made out of various mismatching textiles that were sawn together. Many enter not to be seen ever again.
 
 Treasure Chest - Nutcase
 
 Gravel Pit / Coal Mine - Stomper
-
-A very ragged tent made out of various mismatching textiles that were sawn together. Many enter not to be seen ever again.
 
 Floating Windmill - Vertigo
 This structure was probably designed to lure ships into rocks and bait lost creatures into approaching, seeking shelter during those nasty flesh ripping sand storms.
