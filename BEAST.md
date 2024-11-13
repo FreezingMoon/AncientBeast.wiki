@@ -4,6 +4,8 @@ The contract address for the token is **0x4191f84f66e0b7cc10370ff47a0e2168e35b9b
 
 https://zkevm.polygonscan.com/address/0x4191f84f66e0b7cc10370ff47a0e2168e35b9bdf
 
+
+## Early Access
 The token is currently in Early Access and can be bought only if owning an EA NFT after completing the KYC process.  
 Information about it here: https://early.q-acc.giveth.io  
 You can find the EA for the project here: https://early.q-acc.giveth.io/project/ancient-beast
