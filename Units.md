@@ -68,3 +68,4 @@ Alternatively, each creature is 3d modeled using Blender and have each action re
 ### Resources
 * https://youtu.be/uDqjIdI4bF4
 * https://youtu.be/o05kiVoB2oY
+* https://youtu.be/9_Gz-fFfFek?si=P14nA5xCrgdBSFAP - Rive crash course
