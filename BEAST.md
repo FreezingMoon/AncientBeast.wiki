@@ -5,8 +5,8 @@ The contract address for the token is **0x4191f84f66e0b7cc10370ff47a0e2168e35b9b
 https://zkevm.polygonscan.com/token/0x4191f84f66e0b7cc10370ff47a0e2168e35b9bdf
 
 
-## Early Access
-The token is currently in Early Access and can be bought only if owning an EA NFT after completing the KYC process.  
-Information about it here: https://early.q-acc.giveth.io  
-You can find the EA page for the project here: https://early.q-acc.giveth.io/project/ancient-beast
+## Token Minting
+The token's minting period is is 6-20 December 2024, after completing a KYC process.  
+Information about it here: https://q-acc.giveth.io  
+Project page is over here: https://q-acc.giveth.io/project/ancient-beast
 
