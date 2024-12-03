@@ -7,6 +7,5 @@ https://zkevm.polygonscan.com/token/0x4191f84f66e0b7cc10370ff47a0e2168e35b9bdf
 
 ## Token Minting
 The token's minting period is is 6-20 December 2024, after completing a KYC process.  
-Information about it here: https://q-acc.giveth.io  
-Project page is over here: https://q-acc.giveth.io/project/ancient-beast
+More info about it here: https://q-acc.giveth.io - project page is over here: https://q-acc.giveth.io/project/ancient-beast
 
