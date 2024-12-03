@@ -2,9 +2,6 @@
 
 Our utility project token is called [**XatteR**](https://MintMe.com/token/XatteR), deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years. This token is meant to be stable in value.
 
-### Referral
-[Referral](https://mintme.com/token/XatteR/invite) to the MintMe website: https://mintme.com/token/XatteR/invite - making use of it can help the project!
-
 ### Name
 The name comes from "matter" combined with "X" to represent the mystery factor of this new element, as it can be easily manipulated (alchemy) using Dark Priest's Godlets (the gauntlets) into pretty much any existing element in order to materialize most of the playable units (or used for building structures and unit dwellings in the first upcoming expansion of the game).
 
@@ -19,6 +16,9 @@ The blockchain explorer for the MintMe network can be found over [here](https://
 
 ### Utility
 Besides being an essential tool for on-boarding project [investors](https://www.mintme.com/token/XatteR/MINTME/trade), serving up [bounties](https://github.com/FreezingMoon/AncientBeast/wiki/Token#bounties) to contributors and for various marketing purposes, the token's ultimate goal will be to have in-game utility and given time, even become a vital part of gameplay for upcoming expansions, being the blood of those mods, while always keeping the vanilla version of the game fully free of any type of pay-to-play or pay-to-win elements, allowing for vanity items and customization _at most_.
+
+### Referral
+[Referral](https://mintme.com/token/XatteR/invite) to the MintMe website: https://mintme.com/token/XatteR/invite - making use of it can help the project!
 
 ### Wallets
 #### MintMe
