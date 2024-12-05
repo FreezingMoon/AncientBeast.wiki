@@ -1,9 +1,8 @@
 
 ![BEAST](https://github.com/user-attachments/assets/d2bdc95a-1f3d-462a-88ea-308fe74a4b05)
 
-### Alternates
+### Alternate
 ![BEAST](https://github.com/user-attachments/assets/357ad990-25d7-4bbd-a35a-02c7063ba62e)
-![BEAST](https://github.com/user-attachments/assets/eca4140b-4ba4-4d59-b969-91474165a763)
 
 This is an upcoming project token complementary to [XatteR](XatteR), to be deployed on [zkEVM Polygon](https://polygon.technology/polygon-zkevm) blockchain, as part of the state-of-the-art Web3 accelerator [q/acc](https://qacc.giveth.io) (Quadratic Accelerator). Unlike [XatteR](XatteR), this is not a meme token and will aim for different utility overall. The token can greatly fluctuate in price, as it will not aim for low price and stability.
 
