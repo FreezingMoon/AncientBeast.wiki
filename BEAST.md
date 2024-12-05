@@ -15,8 +15,8 @@ More info about it here: https://q-acc.giveth.io - project page is over here: ht
 
 ### Utility
 $BEAST 🐺 token current and future functionality:
-*     bounties for performing project listed tasks
-*     rewarded for notable project contributions
+* bounties for performing project listed tasks
+* rewarded for notable project contributions
 *     ability to purchase early access to modes
 *     unlock new playable units before release
 *     access to season based game expansion
