@@ -4,6 +4,12 @@
 
 This is an upcoming project token complementary to [XatteR](XatteR), to be deployed on [zkEVM Polygon](https://polygon.technology/polygon-zkevm) blockchain, as part of the state-of-the-art Web3 accelerator [q/acc](https://qacc.giveth.io) (Quadratic Accelerator). Unlike [XatteR](XatteR), this is not a meme token and will aim for different utility overall. The token can greatly fluctuate in price, as it will not aim for low price and stability.
 
+### Name
+This is the second part of the project's name, emphasizing that it can be called just that for short.
+
+### Symbol
+Since the maximum amount of characters for tokens symbols coincide with the name, it's identical: BEAST.
+
 ### Contract
 The contract address for the token is **0x4191f84f66e0b7cc10370ff47a0e2168e35b9bdf**
 
