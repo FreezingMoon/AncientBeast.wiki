@@ -1,7 +1,7 @@
 
-![BEAST](https://github.com/user-attachments/assets/039d1364-1aa1-4b6b-9909-c952fc822920)
+![BEAST](https://github.com/user-attachments/assets/d2bdc95a-1f3d-462a-88ea-308fe74a4b05)
 
-Alternates
+### Alternates
 ![BEAST](https://github.com/user-attachments/assets/357ad990-25d7-4bbd-a35a-02c7063ba62e)
 ![BEAST](https://github.com/user-attachments/assets/eca4140b-4ba4-4d59-b969-91474165a763)
 
