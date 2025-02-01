@@ -8,3 +8,6 @@ Currently the game is Hotseat mode only, meaning you can play against someone th
 
 ### Web Inception
 Currently the game is embedded in the official website (and many others, like online arcades). Eventually want the have the official website (https://AncientBeast.com) to point to the game directly, while the game would include most of the website's functionality within itself.
+
+### Playable Units
+The first unit set is designed overall, having a raster of 49 units (7 realms x 7 unit levels), though they're not all currently playable. Each new major release we're looking to implement, test and refine at least 3 new units, allowing for even more potential strategies and fun.
