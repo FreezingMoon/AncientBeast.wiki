@@ -6,5 +6,5 @@ This is one of the project's main bottlenecks, as it only offers Hotseat mode ri
 ### Versus bots
 Currently the game is Hotseat mode only, meaning you can play against someone that's at the same machine, unless using RDC (remote desktop connection) and taking turns while sharing keyboard and/or mouse. It would be great to allow players to match against decent bots in order to learn the game before ideally going online later on.
 
-### Inception
+### Web Inception
 Currently the game is embedded in the official website (and many others, like online arcades). Eventually want the have the official website (https://AncientBeast.com) to point to the game directly, while the game would include most of the website's functionality within itself.
