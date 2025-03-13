@@ -1,3 +1,5 @@
+**REJECTED.**
+
 We're applying to GSoC 2025. This page will contain the project ideas. Besides rewards from Google (if accepted), we'll also offer project tokens if goals and deadlines are met.
 
 ### Online Multiplayer
