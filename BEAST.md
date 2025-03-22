@@ -2,7 +2,7 @@
 ![BEAST v3](https://github.com/user-attachments/assets/d2bdc95a-1f3d-462a-88ea-308fe74a4b05)
 ![BEAST v2](https://github.com/user-attachments/assets/357ad990-25d7-4bbd-a35a-02c7063ba62e)
 
-This is an upcoming project token complementary to [XatteR](XatteR), to be deployed on [Polygon](https://polygon.technology) blockchain, as part of the state-of-the-art Web3 accelerator [q/acc](https://qacc.giveth.io) (Quadratic Accelerator). Unlike [XatteR](XatteR), this is not a meme token and will aim for different utility overall. The token can greatly fluctuate in price, as it will not aim for low price and stability.
+This is a token complementary to [XatteR](XatteR), deployed on [Polygon](https://polygon.technology) blockchain, as part of the state-of-the-art Web3 accelerator [q/acc](https://qacc.giveth.io) (Quadratic Accelerator). Unlike [XatteR](XatteR), this is not a meme token and will aim for different utility overall. The token can greatly fluctuate in price, as it will not aim for low price and stability.
 
 ### Name
 This is the second part of the project's name, emphasizing that it can be called just that for short. **BEAST**.
