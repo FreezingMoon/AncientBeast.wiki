@@ -14,6 +14,9 @@ If you need to see other examples, check the in-game versions of the existing on
 
 If you're working on a new location and want to see how it works with the current playable creatures, you can test out by importing their [cardboards](https://github.com/FreezingMoon/AncientBeast/tree/master/assets/units/cardboards) and placing them over using one of the tools.
 
+## AI
+You can also use AI tools to generate required props or even the full combat location.
+
 ## Licensing
 This stuff is under [CC-BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0) license, just like pretty much all of the other assets from the project. This means you can redistribute it, reuse it freely and heck, even sell it if you want, as long as the license is mentioned along with the project, [Ancient Beast](https://AncientBeast.com), as well as the other artists in case you used work from.
 
