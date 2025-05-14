@@ -1,4 +1,4 @@
-## Details
+## Theme
 The combat locations are usually themed with one of the deadly sins and tend find themselves situated in one of the game realms described here https://ancientbeast.com/documentation/?id=realms in order to detail and reinforce them.
 They're purely aesthetic, not influencing gameplay mechanics in any way.
 
