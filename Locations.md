@@ -6,7 +6,7 @@ They're purely aesthetic, not influencing gameplay mechanics in any way.
 Their size is 1920 by 1080 pixels, provided in png format, final version being minimized usually using [tinypng](https://tinypng.com). The structure of the backgrounds is as follows: the top 1/3 of the image is the real background, showcasing some interesting scenery, but eye-catching details should not be positioned in the margins in order not to get overlapped by various UI elements, while the bottom 2/3 is basically a floor where the hexagonal grid and units are, so it should be walkable and designed in a way to not confuse players or distract too much from the actual gameplay.
 
 The background (top 1/3) should look rather static overall, as we don't currently support animations for them.  
-The floor (bottom 2/3) should be evenly lit (in the center at least) and have an isometric feel to it.
+The floor (bottom 2/3) should be evenly lit (in the center at least) to match units and have an isometric feel to it.
 
 You can see some screenies of various combat locations in action on our [screenshot gallery](https://ancientbeast.com/media/?type=screenshots#focus).
 
