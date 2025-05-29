@@ -19,7 +19,7 @@ The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, whic
 The blockchain explorer for the MintMe network can be found over [here](https://www.mintme.com/explorer).
 
 ### Utility
-Besides being an essential tool for on-boarding project [investors](https://www.mintme.com/token/XatteR/MINTME/trade), serving up [bounties](https://github.com/FreezingMoon/AncientBeast/wiki/Token#bounties) to contributors and for various marketing purposes, the token's ultimate goal will be to have in-game utility and given time, even become a vital part of gameplay for upcoming expansions, being the blood of those mods, while always keeping the vanilla version of the game fully free of any type of pay-to-play or pay-to-win elements, allowing for vanity items and customization _at most_.
+Besides being an essential tool for on-boarding project [investors](https://www.mintme.com/token/XatteR/MINTME/trade), serving up [bounties](https://github.com/FreezingMoon/AncientBeast/wiki/XatteR#bounties) to contributors and for various marketing purposes, the token's ultimate goal will be to have in-game utility and given time, even become a vital part of gameplay for upcoming expansions, being the blood of those mods, while always keeping the vanilla version of the game fully free of any type of pay-to-play or pay-to-win elements, allowing for vanity items and customization _at most_.
 
 ### Wallets
 #### MintMe
