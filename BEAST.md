@@ -21,8 +21,8 @@ The token's minting period is is 6-20 December 2024, after completing a KYC proc
 More info about it here: https://q-acc.giveth.io - project page is over here: https://q-acc.giveth.io/project/ancient-beast
 
 ### Exchanges
+* [Squid](https://app.squidrouter.com/?chains=137%2C137&tokens=0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee%2C0x4191f84f66e0b7cc10370ff47a0e2168e35b9bdf)
 * [QuickSwap](https://dapp.quickswap.exchange/swap/best/ETH/0x4191F84f66e0B7CC10370Ff47a0E2168E35b9Bdf)
-* [SquidRouter](https://app.squidrouter.com/?chains=137%2C137&tokens=0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee%2C0x4191f84f66e0b7cc10370ff47a0e2168e35b9bdf)
 
 ### Utility
 $BEAST 🐺 token current and future functionality:
