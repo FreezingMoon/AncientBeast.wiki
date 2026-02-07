@@ -7,7 +7,7 @@ This is one of the project's main bottlenecks, as it only offers Hotseat mode ri
 Currently the game is Hotseat mode only, meaning you can play against someone that's at the same machine, unless using RDC (remote desktop connection) and taking turns while sharing keyboard and/or mouse. It would be great to allow players to match against decent bots in order to learn the game before ideally going online later on.
 
 ### Web Inception
-Currently the game is embedded in the official website (and many others, like online arcades). Eventually want the have the official website (https://AncientBeast.com) to point to the game directly, while the game would include most of the website's functionality within itself.
+Currently the game is embedded in the official website (and many others, like online arcades). Eventually want the have the official website (https://AncientBeast.com) to point to the game directly, while the game would include most of the website's functionality within itself. We can adopt a framework and have some of the game views make use of it as well. This will also allow for easier integration of a marketplace given time.
 
 ### Playable Units
 The first unit set is designed overall, having a raster of 49 units (7 realms x 7 unit levels), though they're not all currently playable. Each new major release we're looking to implement, test and refine at least 3 new units, allowing for even more potential strategies and fun. Each playable unit has a passive ability, a basic attack, an advanced ability and an ultimate one.
