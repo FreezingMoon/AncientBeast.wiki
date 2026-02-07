@@ -4,7 +4,7 @@ Besides rewards from Google (if accepted), we're also offering project tokens if
 ### Online Multiplayer
 This is one of the project's main bottlenecks, as it only offers Hotseat mode right now. We had this feature almost working a few years back, but it was never released officially due to a bug that was causing creature moves to desyncronize when a movement related ability was being used. We're dropping Nakama multiplayer engine, which was only used for the lobby part, as the gameplay itself is peer-to-peer (1vs1 or 2vs2). We'll go for Google's OpenMatch or have our own implementation; AI tools like Copilot or Claude can be used in the process to generate parts of the code.
 
-See issue [#2632]
+See issue ##2632
 
 ### Versus bots
 Currently the game is Hotseat mode only, meaning you can play against someone that's at the same machine, unless using RDC (remote desktop connection) and taking turns while sharing keyboard and/or mouse. It would be great to allow players to match against decent bots in order to learn the game before ideally going online later on.
