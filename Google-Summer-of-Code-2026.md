@@ -16,7 +16,7 @@ The first unit set is designed overall, having a raster of 49 units (7 realms x 
 For GSOC, we could have 1-5 new playable units implemented, tested and refined, within deadline period.
 
 ### Demo Mode
-If the game is idle for a while, it could load and auto-play specific demos until there's user input or demo finishes, similar to how arcade games used to showcase gameplay. This would require game state implementation, which should help with instantly loading saved games, without having to wait for all the moves to happen first.
+If the game is idle for a while, it could load and auto-play specific demos until there's user input or demo finishes, similar to how arcade games used to showcase gameplay. This would require state management implementation, which should help with instantly loading saved games, without having to wait for all the moves to happen first.
 
 See issue [#1218](https://github.com/FreezingMoon/AncientBeast/issues/1218)
 
