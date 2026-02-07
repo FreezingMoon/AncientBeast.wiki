@@ -18,7 +18,7 @@ Release
 * [Videos](Videos)
 
 Brainstorm
-* [GSoC 2025](Google-Summer-of-Code-2025)
+* [GSoC 2026](Google-Summer-of-Code-2026)
 * [Expansion](Expansion)
 * [Dwellings](Dwellings)
 * [Perks](Perks)
