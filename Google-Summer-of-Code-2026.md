@@ -1,13 +1,17 @@
 We've applied for GSoC 2026. This page will contain the project ideas. Besides rewards from Google (if accepted), we'll also offer project tokens if goals and deadlines are met.
 
-### Online Multiplayer
+### Online Multiplayer (#2632)
 This is one of the project's main bottlenecks, as it only offers Hotseat mode right now. We had this feature almost working a few years back, but it was never released officially due to a bug that was causing creature moves to desyncronize when a movement related ability was being used. We're dropping Nakama multiplayer engine, which was only used for the lobby part, as the gameplay itself is peer-to-peer (1vs1 or 2vs2). We'll go for Google's OpenMatch or have our own implementation; AI tools like Copilot or Claude can be used in the process to generate parts of the code.
 
-### Versus bots
+### Versus bots (#542)
 Currently the game is Hotseat mode only, meaning you can play against someone that's at the same machine, unless using RDC (remote desktop connection) and taking turns while sharing keyboard and/or mouse. It would be great to allow players to match against decent bots in order to learn the game before ideally going online later on.
 
-### Web Inception
+### Playable Units 
+The first unit set is designed overall, having a raster of 49 units (7 realms x 7 unit levels), though they're not all currently playable. Each new major release we're looking to implement, test and refine at least 3 new units, allowing for even more potential strategies and fun. Each playable unit has a passive ability, a basic attack, an advanced ability and an ultimate one.
+
+
+### Web Inception 
 Currently the game is embedded in the official website (and many others, like online arcades). Eventually want the have the official website (https://AncientBeast.com) to point to the game directly, while the game would include most of the website's functionality within itself. We can adopt a framework and have some of the game views make use of it as well. This will also allow for easier integration of a marketplace given time.
 
-### Playable Units
-The first unit set is designed overall, having a raster of 49 units (7 realms x 7 unit levels), though they're not all currently playable. Each new major release we're looking to implement, test and refine at least 3 new units, allowing for even more potential strategies and fun. Each playable unit has a passive ability, a basic attack, an advanced ability and an ultimate one.
+### Demo Mode (#1218)
+If the game is idle for a while, it could load and auto-play specific demos until there's user input or demo finishes, similar to how arcade games used to showcase gameplay. This would require game state implementation, which should help with instantly loading saved games, without having to wait for all the moves to happen first.
