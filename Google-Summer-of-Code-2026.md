@@ -22,3 +22,5 @@ See issue [#1218](https://github.com/FreezingMoon/AncientBeast/issues/1218)
 
 ### Web Inception 
 Currently the game is embedded in the official website (and many others, like online arcades). Eventually want the have the official website (https://AncientBeast.com) to point to the game directly, while the game would include most of the website's functionality within itself. We can adopt a [framework](https://github.com/FreezingMoon/AncientBeast/discussions/2388) and have some of the game views make use of it as well. This will also allow for easier integration of a marketplace given time.
+
+See discussion [#2388h](ttps://github.com/FreezingMoon/AncientBeast/discussions/2388)
