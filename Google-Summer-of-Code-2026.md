@@ -1,4 +1,4 @@
-We've applied for GSoC 2026. This page will contain the project ideas. Besides rewards from Google (if accepted), we'll also offer project tokens if goals and deadlines are met.
+We've applied for GSoC 2026. This page contains ideas for it. Besides rewards from Google (if accepted), we'll also offer project tokens if goals and deadlines are met.
 
 ### Online Multiplayer
 This is one of the project's main bottlenecks, as it only offers Hotseat mode right now. We had this feature almost working a few years back, but it was never released officially due to a bug that was causing creature moves to desyncronize when a movement related ability was being used. We're dropping Nakama multiplayer engine, which was only used for the lobby part, as the gameplay itself is peer-to-peer (1vs1 or 2vs2). We'll go for Google's OpenMatch or have our own implementation; AI tools like Copilot or Claude can be used in the process to generate parts of the code.
