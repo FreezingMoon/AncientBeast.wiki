@@ -13,7 +13,7 @@ See issue [#542](https://github.com/FreezingMoon/AncientBeast/issues/542)
 
 ### Playable Units 
 The first unit set is designed overall, having a raster of 49 units (7 realms x 7 unit levels), though they're not all currently playable. Each new major release we're looking to implement, test and refine at least 3 new units, allowing for even more potential strategies and fun. Each playable unit has a passive ability, a basic attack, an advanced ability and an ultimate one.
-For GSOC, we could have 3-5 new playable units implemented, tested and refined, within deadline period.
+For GSOC, we could have 3 new playable units implemented, tested and refined, within deadline period.
 
 ### Demo Mode
 If the game is idle for a while, it could load and auto-play specific demos until there's user input or demo finishes, similar to how arcade games used to showcase gameplay. This would require state management implementation, which should help with instantly loading saved games, without having to wait for all the moves to happen first.
