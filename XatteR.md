@@ -41,9 +41,6 @@ They have amount awarded indicated in the title, for example `[bounty: 5 XTR]`.
 #### Receive
 If you're looking to receive a bounty after contributing to the project, you can register on [MintMe](https://www.mintme.com/token/XatteR/invite) and deposit there directly using the corresponding deposit address for XatteR token from your wallet right after you click the "Follow" button over [here](https://www.mintme.com/token/XatteR) in order to get the token to show up listed in the wallet in case you don't have any over there already.
 
-#### Scout game
-Not only that you earn project tokens while contributing to this game, you'll also be able to claim [DEV](https://www.coingecko.com/en/coins/scout-protocol-token) tokens from another game that rewards developers that contribute to whitelisted open source projects https://scoutgame.xyz
-
 ### Listings
 - https://www.mintme.com/token/XatteR
 - https://coinpaprika.com/coin/xtr-xatter
