@@ -6,4 +6,8 @@ Alpha Beta Gamer | https://alphabetagamer.com | Reviews on indie games | Admin@A
 Phaser | https://phaser.io | The engine we're using | support@phaser.io
 FGP | https://freegameplanet.com | Free video games | admin@FreeGamePlanet.com
 OGA | https://opengameart.org | Free game assets | https://opengameart.org/contact
-mod DB | https://moddb.com/games/ancient-beast | Video game modification | press@moddb.com
+
+Here are some pages that would need updated
+Name | Website
+---|---
+mod DB | https://moddb.com/games/ancient-beast
