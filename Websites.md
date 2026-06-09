@@ -7,7 +7,7 @@ Phaser | https://phaser.io | The engine we're using | support@phaser.io
 FGP | https://freegameplanet.com | Free video games | admin@FreeGamePlanet.com
 OGA | https://opengameart.org | Free game assets | https://opengameart.org/contact
 ***
-Here are some pages that would need updated
+Here are some pages that would need updated manually:
 Name | Website
 ---|---
 mod DB | https://moddb.com/games/ancient-beast
