@@ -9,7 +9,7 @@ Gameplay
 * [Tutorial](Tutorial)
 * [Multiplayer](Multiplayer)
 
-Release
+Marketing
 * [Websites](Websites)
 * [Videos](Videos)
 
