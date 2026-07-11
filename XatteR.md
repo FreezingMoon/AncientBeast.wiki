@@ -26,6 +26,8 @@ Besides being an essential tool for on-boarding project [investors](https://www.
 These are the official MintMe wallets that you can use directly:
 - https://mintme.com/token/XatteR/invite
 - https://mintme.com/web-wallet
+- https://dog-swap-nine.vercel.app
+- https://dog-swaplatest.vercel.app
 
 #### ERC20
 You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens, or with our Discord bot (soon on Telegram as well). Here are two guides on now to add MintMe network (and the token) to MetaMask wallet:
