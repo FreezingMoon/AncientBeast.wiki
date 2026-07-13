@@ -26,6 +26,7 @@ Besides being an essential tool for on-boarding project [investors](https://www.
 These are the official MintMe wallets that you can use directly:
 - https://mintme.com/token/XatteR/invite
 - https://mintme.com/web-wallet
+- https://tradeopen.vercel.app
 - https://dog-swap-nine.vercel.app
 - https://dog-swaplatest.vercel.app
 
