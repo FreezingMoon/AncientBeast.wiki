@@ -16,10 +16,10 @@ The symbol of the token is "**XTR**", as the double _t_'s get merged into bigger
 The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, which can also be found [here](https://www.mintme.com/token/XatteR).
 
 ### Explorer
-The blockchain explorer for the MintMe network can be found over [here](https://www.mintme.com/explorer).
+The blockchain explorer for the MintMe network can be found over [here](https://mintme.com/explorer).
 
 ### Utility
-Besides being an essential tool for on-boarding project [investors](https://www.mintme.com/token/XatteR/MINTME/trade), serving up [bounties](https://github.com/FreezingMoon/AncientBeast/wiki/XatteR#bounties) to contributors and for various marketing purposes, the token's ultimate goal will be to have in-game utility and given time, even become a vital part of gameplay for upcoming expansions, being the blood of those mods, while always keeping the vanilla version of the game fully free of any type of pay-to-play or pay-to-win elements, allowing for vanity items and customization _at most_.
+Besides being an essential tool for on-boarding project [investors](https://mintme.com/token/XatteR/MINTME/trade), serving up [bounties](https://github.com/FreezingMoon/AncientBeast/wiki/XatteR#bounties) to contributors and for various marketing purposes, the token's ultimate goal will be to have in-game utility and given time, even become a vital part of gameplay for upcoming expansions, being the blood of those mods, while always keeping the vanilla version of the game fully free of any type of pay-to-play or pay-to-win elements, allowing for vanity items and customization _at most_.
 
 ### Wallets
 #### MintMe
@@ -43,7 +43,7 @@ You can earn XatteR by fixing project issues that are labeled as `bounty`, which
 They have amount awarded indicated in the title, for example `[bounty: 5 XTR]`.
 
 #### Receive
-If you're looking to receive a bounty after contributing to the project, you can register on [MintMe](https://www.mintme.com/token/XatteR/invite) and deposit there directly using the corresponding deposit address for XatteR token from your wallet right after you click the "Follow" button over [here](https://www.mintme.com/token/XatteR) in order to get the token to show up listed in the wallet in case you don't have any over there already.
+If you're looking to receive a bounty after contributing to the project, you can register on [MintMe](https://mintme.com/token/XatteR/invite) and deposit there directly using the corresponding deposit address for XatteR token from your wallet right after you click the "Follow" button over [here](https://mintme.com/token/XatteR) in order to get the token to show up listed in the wallet in case you don't have any over there already.
 
 ### Listings
 - https://www.mintme.com/token/XatteR
