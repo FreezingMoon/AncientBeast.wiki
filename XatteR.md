@@ -31,7 +31,7 @@ These are the official MintMe wallets that you can use directly:
 - https://dog-swaplatest.vercel.app
 
 #### ERC20
-You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens.
+You can use the token with MetaMask and pretty much any wallet that supports ERC20 tokens.  
 Here are two guides on now to add MintMe network (and the token) to MetaMask wallet:
 - https://mintme.com/kb/How-to-add-a-token-to-Metamask-wallet
 - https://coincarp.com/chainlist/mintme-coin
