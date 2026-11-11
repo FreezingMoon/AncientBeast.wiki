@@ -45,10 +45,6 @@ They have amount awarded indicated in the title, for example `[bounty: 5 XTR]`.
 #### Receive
 If you're looking to receive a bounty after contributing to the project, you can register on [MintMe](https://mintme.com/token/XatteR/invite) and deposit there directly using the corresponding deposit address for XatteR token from your wallet right after you click the "Follow" button over [here](https://mintme.com/token/XatteR) in order to get the token to show up listed in the wallet in case you don't have any over there already.
 
-### Listings
-- https://www.mintme.com/token/XatteR
-- https://coinpaprika.com/coin/xtr-xatter
-
 ### Exchanges
 - https://mintme.com/token/XatteR/trade
 - https://1000x.ch/swap
