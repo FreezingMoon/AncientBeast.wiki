@@ -48,7 +48,7 @@ If you're looking to receive a bounty after contributing to the project, you can
 ### Exchanges
 - https://mintme.com/token/XatteR/trade
 - https://1000x.ch/swap
-- https://tradeopen.vercel.app
+- https://tradeopen.vercel.app ❓
 
 ### Listings
 - https://coinvote.cc/coin/XatteR
