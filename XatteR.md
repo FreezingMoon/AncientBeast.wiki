@@ -53,3 +53,9 @@ If you're looking to receive a bounty after contributing to the project, you can
 ### Listings
 - https://coinvote.cc/coin/XatteR
 - https://coinsniper.net/coin/95861
+
+### TODO (after we deploy on Polygon)
+- https://coinmun.com/submit
+- https://ntm.ai/addcoin
+- https://coinboom.net/submit
+- https://top100token.com/submit
