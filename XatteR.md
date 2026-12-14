@@ -52,3 +52,4 @@ If you're looking to receive a bounty after contributing to the project, you can
 
 ### Listings
 - https://coinvote.cc/coin/XatteR
+- https://coinsniper.net/coin/95861
