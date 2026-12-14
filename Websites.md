@@ -11,3 +11,6 @@ Here are some pages that would need updated manually:
 Name | Website
 ---|---
 mod DB | https://moddb.com/games/ancient-beast
+
+### Arcades
+- https://pbbgvault.com/games/ancient-beast
