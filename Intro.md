@@ -1,4 +1,4 @@
-![XatteR](https://github.com/user-attachments/assets/218182c5-3062-4df3-9330-00ba38c57612)
+<img width="555" height="537" alt="XTR" src="https://github.com/user-attachments/assets/086f3198-3a72-40e9-887d-1a3acd36fe2c" />
 
 # Introducing XatteR (XTR)
 ### Powering the Ancient Beast Ecosystem
