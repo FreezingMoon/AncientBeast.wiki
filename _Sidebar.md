@@ -1,8 +1,5 @@
-Token
-* [XatteR](XatteR)
-* [Roadmap](Roadmap)
-
 Development
+* [XatteR](XatteR)
 * [Units](Units)
 * [Locations](Locations)
 * [Factions](Factions)
