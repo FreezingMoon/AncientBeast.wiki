@@ -1,4 +1,4 @@
-Token [XTR](Token)
+Token
 * [Intro](XatteR)
 * [XatteR](XatteR)
 * [Roadmap](Roadmap)
