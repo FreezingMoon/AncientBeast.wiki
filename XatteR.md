@@ -1,7 +1,7 @@
 ![XatteR](https://github.com/user-attachments/assets/218182c5-3062-4df3-9330-00ba38c57612)
 
 ### Info
-Our utility project token is called [**XatteR**](https://MintMe.com/token/XatteR), deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years. This token is meant to be stable in value.
+Our utility project token is called [**XatteR**](https://MintMe.com/token/XatteR), deployed on the [MintMe](https://MintMe.com) network, which is a fork of [Ethereum](https://ethereum.org)'s blockchain. There are under 10 million tokens, most of them being locked for many years.
 
 ### Referral
 [Referral](https://mintme.com/token/XatteR/invite) to the MintMe website: https://mintme.com/token/XatteR/invite - making use of it can help the project!
