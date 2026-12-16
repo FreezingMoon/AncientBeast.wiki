@@ -1,23 +1,23 @@
-Token
+Token [🪙](Token)
 * [Intro](XatteR)
 * [XatteR](XatteR)
 * [Roadmap](Roadmap)
 
-Development
+Development 🛠️
 * [Units](Units)
 * [Locations](Locations)
 * [Factions](Factions)
 * [Tools](Tools)
 
-Gameplay
+Gameplay 🎮
 * [Tutorial](Tutorial)
 * [Multiplayer](Multiplayer)
 
-Marketing
+Marketing 🛒
 * [Websites](Websites)
 * [Videos](Videos)
 
-Brainstorm
+Brainstorm 🧠
 * [Expansion](Expansion)
 * [Dwellings](Dwellings)
 * [Perks](Perks)
