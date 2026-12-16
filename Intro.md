@@ -17,8 +17,6 @@ More than just a token, XatteR represents an opportunity to participate in and s
 
 ## About Ancient Beast
 
-<img width="1280" height="720" alt="ancient-beast-battle-five-take-01" src="https://github.com/user-attachments/assets/beea0642-2ec0-41b0-bc71-90ad60c04758" />
-
 Ancient Beast is a free and open-source tactical strategy game where players assemble teams of creatures and engage in turn-based battles.
 
 The project emphasizes strategic gameplay, distinctive creature designs and community-driven development.
