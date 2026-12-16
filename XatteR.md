@@ -16,7 +16,7 @@ The symbol of the token is "**XTR**", as the double _t_'s get merged into bigger
 The address of the token is **0xB580f1dbA1c17882Fca8f6DDadA8428c9cB177fC**, which can also be found [here](https://www.mintme.com/token/XatteR).
 
 ### Explorer
-The blockchain explorer for the MintMe network can be found over [here](https://mintme.com/explorer).
+The blockchain explorer for the MintMe network can be found over [here](https://mintme.com/explorer/addr/0xb580f1dba1c17882fca8f6ddada8428c9cb177fc).
 
 ### Utility
 Besides being an essential tool for on-boarding project [investors](https://mintme.com/token/XatteR/MINTME/trade), serving up [bounties](https://github.com/FreezingMoon/AncientBeast/wiki/XatteR#bounties) to contributors and for various marketing purposes, the token's ultimate goal will be to have in-game utility and given time, even become a vital part of gameplay for upcoming expansions, being the blood of those mods, while always keeping the vanilla version of the game fully free of any type of pay-to-play or pay-to-win elements, allowing for vanity items and customization _at most_.
