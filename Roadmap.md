@@ -5,7 +5,7 @@
 **Powering the Ancient Beast Ecosystem**
 
 Project: https://AncientBeast.com  
-Token: [XatteR (XTR) ](https://mintme.com/token/XatteR)  
+Website: https://mintme.com/token/XatteR  
 Original Blockchain: MintMe  
 Ticker: XTR
 
