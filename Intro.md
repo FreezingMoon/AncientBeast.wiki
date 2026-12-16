@@ -132,7 +132,7 @@ Useful resources:
 - Ancient Beast: https://AncientBeast.com
 - Token information: https://www.mintme.com/token/XatteR
 - Source code: https://github.com/FreezingMoon/AncientBeast
-- Documentation: https://github.com/FreezingMoon/AncientBeast/wiki/XatteR
+- Documentation: https://github.com/FreezingMoon/AncientBeast/wiki/Token
 
 ## Looking Ahead
 
