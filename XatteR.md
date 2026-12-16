@@ -54,6 +54,7 @@ If you're looking to receive a bounty after contributing to the project, you can
 - https://coinvote.cc/coin/XatteR
 - https://coinsniper.net/coin/95861
 - https://blockspot.io/coin/XatteR
+- https://lagvarse.com/coin?symbol=XTR
 
 ### TODO (after we deploy on Polygon)
 - https://coinmun.com/submit
