@@ -1,3 +1,4 @@
+![XatteR](https://github.com/user-attachments/assets/218182c5-3062-4df3-9330-00ba38c57612)
 # XatteR (XTR)
 ## Development Roadmap
 
