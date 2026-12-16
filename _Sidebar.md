@@ -1,5 +1,5 @@
 Token 🪙
-* [Intro](XatteR)
+* [Intro](Intro)
 * [XatteR](XatteR)
 * [Roadmap](Roadmap)
 
