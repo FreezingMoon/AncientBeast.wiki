@@ -26,7 +26,6 @@ Besides being an essential tool for on-boarding project [investors](https://mint
 These are the official MintMe wallets that you can use directly:
 - https://mintme.com/token/XatteR/invite
 - https://mintme.com/web-wallet
-- https://tradeopen.vercel.app
 - https://dog-swap-nine.vercel.app
 - https://dog-swaplatest.vercel.app
 
@@ -48,7 +47,6 @@ If you're looking to receive a bounty after contributing to the project, you can
 ### Exchanges
 - https://mintme.com/token/XatteR/trade
 - https://1000x.ch/swap
-- https://tradeopen.vercel.app ❓
 
 ### Listings
 - https://coinvote.cc/coin/XatteR
