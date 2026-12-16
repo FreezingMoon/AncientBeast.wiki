@@ -197,6 +197,6 @@ Nothing in this roadmap should be interpreted as a promise of financial returns,
 ---
 
 **XatteR (XTR)**  
-*Supporting the development of Ancient Beast 🐺*
+*Supporting the development of Ancient Beast.*
 
 https://AncientBeast.com
