@@ -9,7 +9,7 @@
 
 ## What is XatteR?
 
-XatteR (XTR) is the utility token associated with **Ancient Beast**, a free, open-source, browser-based tactical strategy game.
+XatteR (XTR) is the utility token for with **Ancient Beast**, a free, open-source, browser-based tactical strategy game.
 
 Created to support the continued development of Ancient Beast, XTR aims to connect the game's development, its community and its expanding ecosystem through blockchain technology.
 
