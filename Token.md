@@ -2,6 +2,6 @@
 
 Here you can find the documents related to the XatteR (XTR) utility token for the Ancient Beast 🐺 project:
 
-* [Announcement](Intro)
-* [Whitepaper](XatteR)
-* [Roadmap](Roadmap)
+* [Announcement](Intro) 📣
+* [Whitepaper](XatteR) 📃
+* [Roadmap](Roadmap) 🗺️
