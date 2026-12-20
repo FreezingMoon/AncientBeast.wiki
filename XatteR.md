@@ -59,3 +59,20 @@ If you're looking to receive a bounty after contributing to the project, you can
 - https://ntm.ai/addcoin
 - https://coinboom.net/submit
 - https://top100token.com/submit
+
+https://coinscope.co
+https://gemfinder.cc
+https://coinvote.cc
+https://freshcoins.io
+https://coinmooner.com
+https://coincatapult.com
+https://launchbar.pro
+https://coindizzy.com
+https://cryptogems.tips
+https://coinbazooka.com
+https://cntoken.io
+https://cointoplist.net
+https://cryptogugu.com
+https://coingem.com
+https://coinhunt.cc
+https://coinranking.com
